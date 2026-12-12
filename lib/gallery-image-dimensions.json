@@ -1,0 +1,914 @@
+{
+  "/images/work/gallery/4paradigm-branding/1.jpg": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/work/gallery/4paradigm-branding/10.jpg": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/work/gallery/4paradigm-branding/11.jpg": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/work/gallery/4paradigm-branding/2.jpg": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/work/gallery/4paradigm-branding/21.jpg": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/work/gallery/4paradigm-branding/22.jpg": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/work/gallery/4paradigm-branding/3.jpg": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/work/gallery/4paradigm-branding/4.jpg": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/work/gallery/4paradigm-branding/6.jpg": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/work/gallery/4paradigm-branding/7.jpg": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/work/gallery/4paradigm-branding/8.jpg": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/work/gallery/4paradigm-branding/9.jpg": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/work/gallery/4paradigm-culture-ip/1.jpg": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/work/gallery/4paradigm-culture-ip/10.jpg": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/work/gallery/4paradigm-culture-ip/2.jpg": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/work/gallery/4paradigm-culture-ip/3.jpg": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/work/gallery/4paradigm-culture-ip/4.jpg": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/work/gallery/4paradigm-culture-ip/5.jpg": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/work/gallery/4paradigm-culture-ip/6.jpg": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/work/gallery/4paradigm-culture-ip/7.jpg": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/work/gallery/4paradigm-culture-ip/9.jpg": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/work/gallery/4paradigm-culture-ip/%E7%AC%94%E8%AE%B0%E6%9C%AC1.jpg": {
+    "width": 3000,
+    "height": 2000
+  },
+  "/images/work/gallery/4paradigm-culture-ip/%E7%AC%94%E8%AE%B0%E6%9C%AC2.jpg": {
+    "width": 3000,
+    "height": 2000
+  },
+  "/images/work/gallery/4paradigm-culture-system/%E7%AC%AC%E5%9B%9B%E8%8C%83%E5%BC%8F%E4%BC%81%E4%B8%9A%E6%96%87%E5%8C%96%E8%AE%BE%E8%AE%A1%E6%96%B9%E6%A1%88-10.jpg": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/work/gallery/4paradigm-culture-system/%E7%AC%AC%E5%9B%9B%E8%8C%83%E5%BC%8F%E4%BC%81%E4%B8%9A%E6%96%87%E5%8C%96%E8%AE%BE%E8%AE%A1%E6%96%B9%E6%A1%88-12.jpg": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/work/gallery/4paradigm-culture-system/%E7%AC%AC%E5%9B%9B%E8%8C%83%E5%BC%8F%E4%BC%81%E4%B8%9A%E6%96%87%E5%8C%96%E8%AE%BE%E8%AE%A1%E6%96%B9%E6%A1%88-14.jpg": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/work/gallery/4paradigm-culture-system/%E7%AC%AC%E5%9B%9B%E8%8C%83%E5%BC%8F%E4%BC%81%E4%B8%9A%E6%96%87%E5%8C%96%E8%AE%BE%E8%AE%A1%E6%96%B9%E6%A1%88-16.jpg": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/work/gallery/4paradigm-culture-system/%E7%AC%AC%E5%9B%9B%E8%8C%83%E5%BC%8F%E4%BC%81%E4%B8%9A%E6%96%87%E5%8C%96%E8%AE%BE%E8%AE%A1%E6%96%B9%E6%A1%88-17.jpg": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/work/gallery/4paradigm-culture-system/%E7%AC%AC%E5%9B%9B%E8%8C%83%E5%BC%8F%E4%BC%81%E4%B8%9A%E6%96%87%E5%8C%96%E8%AE%BE%E8%AE%A1%E6%96%B9%E6%A1%88-18.jpg": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/work/gallery/4paradigm-culture-system/%E7%AC%AC%E5%9B%9B%E8%8C%83%E5%BC%8F%E4%BC%81%E4%B8%9A%E6%96%87%E5%8C%96%E8%AE%BE%E8%AE%A1%E6%96%B9%E6%A1%88-19.jpg": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/work/gallery/4paradigm-culture-system/%E7%AC%AC%E5%9B%9B%E8%8C%83%E5%BC%8F%E4%BC%81%E4%B8%9A%E6%96%87%E5%8C%96%E8%AE%BE%E8%AE%A1%E6%96%B9%E6%A1%88-20.jpg": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/work/gallery/4paradigm-culture-system/%E7%AC%AC%E5%9B%9B%E8%8C%83%E5%BC%8F%E4%BC%81%E4%B8%9A%E6%96%87%E5%8C%96%E8%AE%BE%E8%AE%A1%E6%96%B9%E6%A1%88-23.jpg": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/work/gallery/4paradigm-culture-system/%E7%AC%AC%E5%9B%9B%E8%8C%83%E5%BC%8F%E4%BC%81%E4%B8%9A%E6%96%87%E5%8C%96%E8%AE%BE%E8%AE%A1%E6%96%B9%E6%A1%88-24.jpg": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/work/gallery/4paradigm-culture-system/%E7%AC%AC%E5%9B%9B%E8%8C%83%E5%BC%8F%E4%BC%81%E4%B8%9A%E6%96%87%E5%8C%96%E8%AE%BE%E8%AE%A1%E6%96%B9%E6%A1%88-25.jpg": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/work/gallery/4paradigm-culture-system/%E7%AC%AC%E5%9B%9B%E8%8C%83%E5%BC%8F%E4%BC%81%E4%B8%9A%E6%96%87%E5%8C%96%E8%AE%BE%E8%AE%A1%E6%96%B9%E6%A1%88-26.jpg": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/work/gallery/4paradigm-culture-system/%E7%AC%AC%E5%9B%9B%E8%8C%83%E5%BC%8F%E4%BC%81%E4%B8%9A%E6%96%87%E5%8C%96%E8%AE%BE%E8%AE%A1%E6%96%B9%E6%A1%88-27.jpg": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/work/gallery/4paradigm-culture-system/%E7%AC%AC%E5%9B%9B%E8%8C%83%E5%BC%8F%E4%BC%81%E4%B8%9A%E6%96%87%E5%8C%96%E8%AE%BE%E8%AE%A1%E6%96%B9%E6%A1%88-28.jpg": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/work/gallery/4paradigm-heiwa-ip/1.jpg": {
+    "width": 1920,
+    "height": 1080
+  },
+  "/images/work/gallery/4paradigm-heiwa-ip/2.jpg": {
+    "width": 1474,
+    "height": 828
+  },
+  "/images/work/gallery/4paradigm-heiwa-ip/3.jpg": {
+    "width": 1920,
+    "height": 1080
+  },
+  "/images/work/gallery/4paradigm-heiwa-ip/4.jpg": {
+    "width": 1920,
+    "height": 1080
+  },
+  "/images/work/gallery/4paradigm-heiwa-ip/5.jpg": {
+    "width": 1920,
+    "height": 1080
+  },
+  "/images/work/gallery/4paradigm-mahjong/3.jpg": {
+    "width": 1066,
+    "height": 1600
+  },
+  "/images/work/gallery/4paradigm-mahjong/4.jpg": {
+    "width": 1066,
+    "height": 1600
+  },
+  "/images/work/gallery/4paradigm-mahjong/5.jpg": {
+    "width": 1066,
+    "height": 1600
+  },
+  "/images/work/gallery/4paradigm-mahjong/6.jpg": {
+    "width": 1066,
+    "height": 1600
+  },
+  "/images/work/gallery/4paradigm-marketing/1.jpg": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/work/gallery/4paradigm-marketing/10.jpg": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/work/gallery/4paradigm-marketing/11.jpg": {
+    "width": 1600,
+    "height": 1005
+  },
+  "/images/work/gallery/4paradigm-marketing/12.jpg": {
+    "width": 1600,
+    "height": 2646
+  },
+  "/images/work/gallery/4paradigm-marketing/13.jpg": {
+    "width": 1600,
+    "height": 2906
+  },
+  "/images/work/gallery/4paradigm-marketing/2.jpg": {
+    "width": 1600,
+    "height": 1790
+  },
+  "/images/work/gallery/4paradigm-marketing/3.jpg": {
+    "width": 1600,
+    "height": 3041
+  },
+  "/images/work/gallery/4paradigm-marketing/4.jpg": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/work/gallery/4paradigm-marketing/5.jpg": {
+    "width": 1600,
+    "height": 3911
+  },
+  "/images/work/gallery/4paradigm-marketing/6.jpg": {
+    "width": 1600,
+    "height": 7175
+  },
+  "/images/work/gallery/4paradigm-marketing/7.jpg": {
+    "width": 1600,
+    "height": 4162
+  },
+  "/images/work/gallery/4paradigm-marketing/8.jpg": {
+    "width": 1600,
+    "height": 3968
+  },
+  "/images/work/gallery/4paradigm-marketing/9.jpg": {
+    "width": 1600,
+    "height": 2861
+  },
+  "/images/work/gallery/4paradigm-onboarding-gifts/06.jpg": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/work/gallery/4paradigm-onboarding-gifts/1.jpg": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/work/gallery/4paradigm-onboarding-gifts/2.jpg": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/work/gallery/4paradigm-onboarding-gifts/3.jpg": {
+    "width": 959,
+    "height": 1600
+  },
+  "/images/work/gallery/4paradigm-onboarding-gifts/4.jpg": {
+    "width": 1600,
+    "height": 1287
+  },
+  "/images/work/gallery/4paradigm-onboarding-gifts/5.gif": {
+    "width": 1920,
+    "height": 1080
+  },
+  "/images/work/gallery/4paradigm-onboarding-gifts/7.jpg": {
+    "width": 1600,
+    "height": 1067
+  },
+  "/images/work/gallery/4paradigm-product-delivery/1.jpg": {
+    "width": 2880,
+    "height": 1283
+  },
+  "/images/work/gallery/4paradigm-product-delivery/10.jpg": {
+    "width": 2880,
+    "height": 1620
+  },
+  "/images/work/gallery/4paradigm-product-delivery/11.jpg": {
+    "width": 2880,
+    "height": 1283
+  },
+  "/images/work/gallery/4paradigm-product-delivery/12.jpg": {
+    "width": 2880,
+    "height": 1620
+  },
+  "/images/work/gallery/4paradigm-product-delivery/13.jpg": {
+    "width": 2880,
+    "height": 3837
+  },
+  "/images/work/gallery/4paradigm-product-delivery/14.jpg": {
+    "width": 2880,
+    "height": 1620
+  },
+  "/images/work/gallery/4paradigm-product-delivery/15.jpg": {
+    "width": 2880,
+    "height": 1620
+  },
+  "/images/work/gallery/4paradigm-product-delivery/2.jpg": {
+    "width": 2880,
+    "height": 1620
+  },
+  "/images/work/gallery/4paradigm-product-delivery/3.jpg": {
+    "width": 2880,
+    "height": 1620
+  },
+  "/images/work/gallery/4paradigm-product-delivery/4.jpg": {
+    "width": 2880,
+    "height": 1620
+  },
+  "/images/work/gallery/4paradigm-product-delivery/5.jpg": {
+    "width": 2880,
+    "height": 1283
+  },
+  "/images/work/gallery/4paradigm-product-delivery/6.jpg": {
+    "width": 2880,
+    "height": 1620
+  },
+  "/images/work/gallery/4paradigm-product-delivery/7.jpg": {
+    "width": 2880,
+    "height": 1620
+  },
+  "/images/work/gallery/4paradigm-product-delivery/8.jpg": {
+    "width": 2880,
+    "height": 1620
+  },
+  "/images/work/gallery/4paradigm-product-delivery/9.jpg": {
+    "width": 2880,
+    "height": 1620
+  },
+  "/images/work/gallery/4paradigm-store-gifts/1.jpg": {
+    "width": 2000,
+    "height": 1333
+  },
+  "/images/work/gallery/4paradigm-store-gifts/2.jpg": {
+    "width": 2000,
+    "height": 1333
+  },
+  "/images/work/gallery/4paradigm-store-gifts/3.jpg": {
+    "width": 2000,
+    "height": 1333
+  },
+  "/images/work/gallery/4paradigm-store-gifts/4.jpg": {
+    "width": 2000,
+    "height": 1333
+  },
+  "/images/work/gallery/4paradigm-store-gifts/5.jpg": {
+    "width": 2000,
+    "height": 1333
+  },
+  "/images/work/gallery/4paradigm-store-gifts/6.jpg": {
+    "width": 2000,
+    "height": 1309
+  },
+  "/images/work/gallery/4paradigm-store-gifts/7.jpg": {
+    "width": 2000,
+    "height": 1333
+  },
+  "/images/work/gallery/4paradigm-store-gifts/8.jpg": {
+    "width": 2000,
+    "height": 1333
+  },
+  "/images/work/gallery/emonster-branding/01.jpg": {
+    "width": 3840,
+    "height": 2401
+  },
+  "/images/work/gallery/emonster-branding/02.jpg": {
+    "width": 3840,
+    "height": 2400
+  },
+  "/images/work/gallery/emonster-branding/03.jpg": {
+    "width": 3840,
+    "height": 2401
+  },
+  "/images/work/gallery/emonster-branding/04.jpg": {
+    "width": 3840,
+    "height": 2401
+  },
+  "/images/work/gallery/emonster-branding/05.jpg": {
+    "width": 3840,
+    "height": 2401
+  },
+  "/images/work/gallery/emonster-branding/06.jpg": {
+    "width": 3840,
+    "height": 2160
+  },
+  "/images/work/gallery/emonster-branding/07.jpg": {
+    "width": 3840,
+    "height": 2160
+  },
+  "/images/work/gallery/emonster-branding/08.jpg": {
+    "width": 3840,
+    "height": 2159
+  },
+  "/images/work/gallery/emonster-branding/09.jpg": {
+    "width": 3840,
+    "height": 2159
+  },
+  "/images/work/gallery/emonster-branding/10.jpg": {
+    "width": 3840,
+    "height": 2401
+  },
+  "/images/work/gallery/emonster-branding/11.jpg": {
+    "width": 3840,
+    "height": 2656
+  },
+  "/images/work/gallery/food-brand-packaging-design/01.jpg": {
+    "width": 2600,
+    "height": 1462
+  },
+  "/images/work/gallery/food-brand-packaging-design/02.jpg": {
+    "width": 2600,
+    "height": 1462
+  },
+  "/images/work/gallery/food-brand-packaging-design/03.jpg": {
+    "width": 2600,
+    "height": 1462
+  },
+  "/images/work/gallery/food-brand-packaging-design/04.jpg": {
+    "width": 2600,
+    "height": 1462
+  },
+  "/images/work/gallery/food-brand-packaging-design/05.jpg": {
+    "width": 2600,
+    "height": 1462
+  },
+  "/images/work/gallery/food-brand-packaging-design/06.jpg": {
+    "width": 2600,
+    "height": 1462
+  },
+  "/images/work/gallery/food-brand-packaging-design/07.jpg": {
+    "width": 2600,
+    "height": 1462
+  },
+  "/images/work/gallery/food-brand-packaging-design/08.jpg": {
+    "width": 2600,
+    "height": 1462
+  },
+  "/images/work/gallery/food-brand-packaging-design/09.jpg": {
+    "width": 2600,
+    "height": 1462
+  },
+  "/images/work/gallery/food-brand-packaging-design/10.jpg": {
+    "width": 2600,
+    "height": 1462
+  },
+  "/images/work/gallery/meizhibao-branding/01.jpg": {
+    "width": 3840,
+    "height": 2399
+  },
+  "/images/work/gallery/meizhibao-branding/02.jpg": {
+    "width": 3840,
+    "height": 2400
+  },
+  "/images/work/gallery/meizhibao-branding/03.jpg": {
+    "width": 3840,
+    "height": 2399
+  },
+  "/images/work/gallery/meizhibao-branding/04.jpg": {
+    "width": 3840,
+    "height": 2399
+  },
+  "/images/work/gallery/meizhibao-branding/05.jpg": {
+    "width": 3840,
+    "height": 2401
+  },
+  "/images/work/gallery/meizhibao-branding/06.jpg": {
+    "width": 3840,
+    "height": 2400
+  },
+  "/images/work/gallery/meizhibao-branding/07.jpg": {
+    "width": 3840,
+    "height": 2400
+  },
+  "/images/work/gallery/meizhibao-branding/08.jpg": {
+    "width": 3840,
+    "height": 2401
+  },
+  "/images/work/gallery/meizhibao-branding/09.jpg": {
+    "width": 3840,
+    "height": 2400
+  },
+  "/images/work/gallery/meizhibao-branding/10.jpg": {
+    "width": 3840,
+    "height": 2400
+  },
+  "/images/work/gallery/meizhibao-branding/11.jpg": {
+    "width": 3840,
+    "height": 2400
+  },
+  "/images/work/gallery/nine-ai-branding/01.jpg": {
+    "width": 1920,
+    "height": 1080
+  },
+  "/images/work/gallery/nine-ai-branding/02.jpg": {
+    "width": 1920,
+    "height": 1080
+  },
+  "/images/work/gallery/nine-ai-branding/03.jpg": {
+    "width": 1920,
+    "height": 1080
+  },
+  "/images/work/gallery/nine-ai-branding/04.jpg": {
+    "width": 1920,
+    "height": 1080
+  },
+  "/images/work/gallery/nine-ai-branding/05.jpg": {
+    "width": 1920,
+    "height": 1080
+  },
+  "/images/work/gallery/nine-ai-branding/06.jpg": {
+    "width": 1920,
+    "height": 1080
+  },
+  "/images/work/gallery/nine-ai-branding/07.jpg": {
+    "width": 1920,
+    "height": 1080
+  },
+  "/images/work/gallery/nine-ai-branding/08.jpg": {
+    "width": 1920,
+    "height": 1080
+  },
+  "/images/work/gallery/nine-ai-branding/09.jpg": {
+    "width": 1920,
+    "height": 1080
+  },
+  "/images/work/gallery/nine-ai-branding/10.jpg": {
+    "width": 1920,
+    "height": 1080
+  },
+  "/images/work/gallery/nine-ai-branding/11.jpg": {
+    "width": 1920,
+    "height": 1080
+  },
+  "/images/work/gallery/nine-ai-branding/12.jpg": {
+    "width": 1920,
+    "height": 1080
+  },
+  "/images/work/gallery/nine-ai-branding/13.jpg": {
+    "width": 1920,
+    "height": 1080
+  },
+  "/images/work/gallery/nine-ai-branding/14.jpg": {
+    "width": 1920,
+    "height": 1080
+  },
+  "/images/work/gallery/nine-ai-branding/15.jpg": {
+    "width": 1920,
+    "height": 1080
+  },
+  "/images/work/gallery/northeastern-choice-branding/01.jpg": {
+    "width": 2600,
+    "height": 1625
+  },
+  "/images/work/gallery/northeastern-choice-branding/02.jpg": {
+    "width": 2600,
+    "height": 1625
+  },
+  "/images/work/gallery/northeastern-choice-branding/03.jpg": {
+    "width": 2600,
+    "height": 1625
+  },
+  "/images/work/gallery/northeastern-choice-branding/04.jpg": {
+    "width": 3000,
+    "height": 1875
+  },
+  "/images/work/gallery/northeastern-choice-branding/05.jpg": {
+    "width": 2600,
+    "height": 1736
+  },
+  "/images/work/gallery/northeastern-choice-branding/06.jpg": {
+    "width": 2600,
+    "height": 1736
+  },
+  "/images/work/gallery/northeastern-choice-branding/07.jpg": {
+    "width": 2600,
+    "height": 1463
+  },
+  "/images/work/gallery/northeastern-choice-branding/08.jpg": {
+    "width": 2600,
+    "height": 1624
+  },
+  "/images/work/gallery/northeastern-choice-branding/09.jpg": {
+    "width": 2600,
+    "height": 1462
+  },
+  "/images/work/gallery/northeastern-choice-branding/10.jpg": {
+    "width": 2600,
+    "height": 1464
+  },
+  "/images/work/gallery/northeastern-choice-branding/11.jpg": {
+    "width": 2600,
+    "height": 1461
+  },
+  "/images/work/gallery/northeastern-choice-branding/12.jpg": {
+    "width": 2600,
+    "height": 1624
+  },
+  "/images/work/gallery/product-packaging-design/01.jpg": {
+    "width": 3840,
+    "height": 2160
+  },
+  "/images/work/gallery/product-packaging-design/02.jpg": {
+    "width": 3840,
+    "height": 2160
+  },
+  "/images/work/gallery/product-packaging-design/03.jpg": {
+    "width": 3840,
+    "height": 2159
+  },
+  "/images/work/gallery/product-packaging-design/04.jpg": {
+    "width": 3840,
+    "height": 2743
+  },
+  "/images/work/gallery/product-packaging-design/05.jpg": {
+    "width": 3840,
+    "height": 2743
+  },
+  "/images/work/gallery/product-packaging-design/06.jpg": {
+    "width": 3840,
+    "height": 2743
+  },
+  "/images/work/gallery/product-packaging-design/07.jpg": {
+    "width": 3840,
+    "height": 2159
+  },
+  "/images/work/gallery/product-packaging-design/08.jpg": {
+    "width": 3840,
+    "height": 2400
+  },
+  "/images/work/gallery/product-packaging-design/09.jpg": {
+    "width": 3840,
+    "height": 2400
+  },
+  "/images/work/gallery/product-packaging-design/10.jpg": {
+    "width": 3840,
+    "height": 2400
+  },
+  "/images/work/gallery/product-packaging-design/11.jpg": {
+    "width": 3840,
+    "height": 2048
+  },
+  "/images/work/gallery/product-packaging-design/12.jpg": {
+    "width": 3840,
+    "height": 2159
+  },
+  "/images/work/gallery/product-packaging-design/13.jpg": {
+    "width": 3840,
+    "height": 2159
+  },
+  "/images/work/gallery/product-packaging-design/14.jpg": {
+    "width": 3840,
+    "height": 2159
+  },
+  "/images/work/gallery/product-packaging-design/15.jpg": {
+    "width": 3840,
+    "height": 2159
+  },
+  "/images/work/gallery/tetellus-branding/1.jpg": {
+    "width": 975,
+    "height": 1600
+  },
+  "/images/work/gallery/tetellus-branding/10.jpg": {
+    "width": 1600,
+    "height": 1290
+  },
+  "/images/work/gallery/tetellus-branding/11.jpg": {
+    "width": 1600,
+    "height": 1066
+  },
+  "/images/work/gallery/tetellus-branding/12.jpg": {
+    "width": 1600,
+    "height": 1037
+  },
+  "/images/work/gallery/tetellus-branding/13.jpg": {
+    "width": 1600,
+    "height": 1240
+  },
+  "/images/work/gallery/tetellus-branding/14.jpg": {
+    "width": 1600,
+    "height": 1133
+  },
+  "/images/work/gallery/tetellus-branding/15.jpg": {
+    "width": 1600,
+    "height": 1036
+  },
+  "/images/work/gallery/tetellus-branding/16.jpg": {
+    "width": 1600,
+    "height": 1192
+  },
+  "/images/work/gallery/tetellus-branding/17.jpg": {
+    "width": 1600,
+    "height": 1072
+  },
+  "/images/work/gallery/tetellus-branding/18.jpg": {
+    "width": 1600,
+    "height": 1066
+  },
+  "/images/work/gallery/tetellus-branding/19.jpg": {
+    "width": 1600,
+    "height": 1066
+  },
+  "/images/work/gallery/tetellus-branding/20.jpg": {
+    "width": 1600,
+    "height": 1014
+  },
+  "/images/work/gallery/tetellus-branding/21.jpg": {
+    "width": 1600,
+    "height": 1141
+  },
+  "/images/work/gallery/tetellus-branding/22.jpg": {
+    "width": 1443,
+    "height": 1600
+  },
+  "/images/work/gallery/tetellus-branding/23.jpg": {
+    "width": 1600,
+    "height": 1123
+  },
+  "/images/work/gallery/tetellus-branding/24.jpg": {
+    "width": 1600,
+    "height": 1158
+  },
+  "/images/work/gallery/tetellus-branding/25.jpg": {
+    "width": 1600,
+    "height": 1117
+  },
+  "/images/work/gallery/tetellus-branding/26.jpg": {
+    "width": 1600,
+    "height": 1158
+  },
+  "/images/work/gallery/tetellus-branding/27.jpg": {
+    "width": 1600,
+    "height": 1583
+  },
+  "/images/work/gallery/tetellus-branding/28.jpg": {
+    "width": 1600,
+    "height": 962
+  },
+  "/images/work/gallery/tetellus-branding/29.jpg": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/work/gallery/tetellus-branding/3.jpg": {
+    "width": 1600,
+    "height": 1042
+  },
+  "/images/work/gallery/tetellus-branding/30.jpg": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/work/gallery/tetellus-branding/31.jpg": {
+    "width": 1600,
+    "height": 445
+  },
+  "/images/work/gallery/tetellus-branding/4.jpg": {
+    "width": 1600,
+    "height": 1042
+  },
+  "/images/work/gallery/tetellus-branding/5.jpg": {
+    "width": 1600,
+    "height": 791
+  },
+  "/images/work/gallery/tetellus-branding/6.jpg": {
+    "width": 1600,
+    "height": 1042
+  },
+  "/images/work/gallery/tetellus-branding/7.jpg": {
+    "width": 1600,
+    "height": 1041
+  },
+  "/images/work/gallery/tetellus-branding/8.jpg": {
+    "width": 1600,
+    "height": 1041
+  },
+  "/images/work/gallery/tetellus-branding/9.jpg": {
+    "width": 1600,
+    "height": 1041
+  },
+  "/images/work/gallery/yuanhuan-intelligent/1.jpg": {
+    "width": 2560,
+    "height": 1463
+  },
+  "/images/work/gallery/yuanhuan-intelligent/2.jpg": {
+    "width": 2560,
+    "height": 1600
+  },
+  "/images/work/gallery/yuanhuan-intelligent/3.jpg": {
+    "width": 2560,
+    "height": 1829
+  },
+  "/images/work/gallery/yuanhuan-intelligent/4.jpg": {
+    "width": 2560,
+    "height": 1440
+  },
+  "/images/work/gallery/yuanhuan-intelligent/5.jpg": {
+    "width": 2560,
+    "height": 1463
+  },
+  "/images/work/gallery/yuanhuan-intelligent/6.jpg": {
+    "width": 2560,
+    "height": 1440
+  },
+  "/images/work/gallery/zhipu-agent-openday/%E5%93%81%E7%89%8C%E4%BD%9C%E5%93%81%E9%9B%86260722-41.jpg": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/work/gallery/zhipu-agent-openday/%E5%93%81%E7%89%8C%E4%BD%9C%E5%93%81%E9%9B%86260722-42.jpg": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/work/gallery/zhipu-brand-upgrade/1.jpg": {
+    "width": 3840,
+    "height": 2742
+  },
+  "/images/work/gallery/zhipu-brand-upgrade/10.jpg": {
+    "width": 3840,
+    "height": 2820
+  },
+  "/images/work/gallery/zhipu-brand-upgrade/11.jpg": {
+    "width": 3840,
+    "height": 2236
+  },
+  "/images/work/gallery/zhipu-brand-upgrade/12.jpg": {
+    "width": 3840,
+    "height": 2160
+  },
+  "/images/work/gallery/zhipu-brand-upgrade/13.jpg": {
+    "width": 3840,
+    "height": 2368
+  },
+  "/images/work/gallery/zhipu-brand-upgrade/14-1.jpg": {
+    "width": 3840,
+    "height": 2160
+  },
+  "/images/work/gallery/zhipu-brand-upgrade/14-2.jpg": {
+    "width": 3840,
+    "height": 2160
+  },
+  "/images/work/gallery/zhipu-brand-upgrade/14-3.jpg": {
+    "width": 3840,
+    "height": 2160
+  },
+  "/images/work/gallery/zhipu-brand-upgrade/15.jpg": {
+    "width": 3840,
+    "height": 2410
+  },
+  "/images/work/gallery/zhipu-brand-upgrade/16.jpg": {
+    "width": 3840,
+    "height": 2160
+  },
+  "/images/work/gallery/zhipu-brand-upgrade/17.jpg": {
+    "width": 3840,
+    "height": 2392
+  },
+  "/images/work/gallery/zhipu-brand-upgrade/18.jpg": {
+    "width": 3840,
+    "height": 2576
+  },
+  "/images/work/gallery/zhipu-brand-upgrade/19.jpg": {
+    "width": 3840,
+    "height": 2160
+  },
+  "/images/work/gallery/zhipu-brand-upgrade/2.jpg": {
+    "width": 3840,
+    "height": 2160
+  },
+  "/images/work/gallery/zhipu-brand-upgrade/3.jpg": {
+    "width": 3840,
+    "height": 2160
+  },
+  "/images/work/gallery/zhipu-brand-upgrade/4.jpg": {
+    "width": 3840,
+    "height": 2160
+  },
+  "/images/work/gallery/zhipu-brand-upgrade/5.jpg": {
+    "width": 3840,
+    "height": 2160
+  },
+  "/images/work/gallery/zhipu-brand-upgrade/6.jpg": {
+    "width": 3840,
+    "height": 2816
+  },
+  "/images/work/gallery/zhipu-brand-upgrade/7.jpg": {
+    "width": 3840,
+    "height": 2160
+  },
+  "/images/work/gallery/zhipu-brand-upgrade/8.jpg": {
+    "width": 3840,
+    "height": 2516
+  },
+  "/images/work/gallery/zhipu-brand-upgrade/9.jpg": {
+    "width": 3840,
+    "height": 2160
+  },
+  "/images/work/gallery/zhipu-foundation-model/2.jpg": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/work/gallery/zhipu-foundation-model/3.jpg": {
+    "width": 1600,
+    "height": 896
+  },
+  "/images/work/gallery/zhipu-foundation-model/4.jpg": {
+    "width": 1600,
+    "height": 896
+  },
+  "/images/work/gallery/zhipu-foundation-model/5.jpg": {
+    "width": 1600,
+    "height": 896
+  },
+  "/images/work/gallery/zhipu-foundation-model/6.jpg": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/work/gallery/zhipu-foundation-model/7.jpg": {
+    "width": 1600,
+    "height": 900
+  }
+}

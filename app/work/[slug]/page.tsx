@@ -6,6 +6,9 @@ import { SiteFooter } from "@/components/site/site-footer";
 import { RelatedWorks } from "@/components/site/related-works";
 import { getWorkProject, workProjects } from "@/lib/work-projects";
 import { coverImages } from "@/lib/work-images";
+import galleryDimensions from "@/lib/gallery-image-dimensions.json";
+
+const imageDimensions: Record<string, { width: number; height: number }> = galleryDimensions;
 
 export function generateStaticParams() {
   return workProjects.map((project) => ({ slug: project.slug }));
@@ -81,8 +84,17 @@ export default async function WorkProjectPage({ params }: PageProps<"/work/[slug
                 {/\.(mp4|webm|mov)$/i.test(src) ? (
                   <video src={src} autoPlay muted loop playsInline aria-label={project.title} />
                 ) : (
-                  // eslint-disable-next-line @next/next/no-img-element
-                  <img src={src} alt={project.title} loading="lazy" />
+                  <Image
+                    src={src}
+                    alt={project.title}
+                    width={imageDimensions[src].width}
+                    height={imageDimensions[src].height}
+                    sizes={project.galleryColumns === 2
+                      ? "(max-width: 640px) calc(100vw - 48px), (max-width: 1140px) calc((100vw - 68px) / 2), 536px"
+                      : "(max-width: 1140px) calc(100vw - 48px), 1092px"}
+                    quality={85}
+                    loading="lazy"
+                  />
                 )}
               </div>
             ))}
