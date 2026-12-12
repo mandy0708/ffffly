@@ -1067,7 +1067,7 @@ a.project-meta-item .value:hover { opacity: 0.7; }
 .nav-links a[data-active="true"], .site-nav-links a[data-active="true"] { font-weight: 400; }
 
 .work-filter button:hover { color: var(--ink); background: var(--surface-alt); }
-.work-filter button[data-active="true"]:hover { background: var(--pill-active-bg); }
+.work-filter button[data-active="true"]:hover { background: var(--pill-active-bg); color: var(--pill-active-fg); }
 
 /* --- Decoration: soft gradient blobs + dot grid ---
    Purely ornamental pseudo-elements: no layout impact, behind all content,
