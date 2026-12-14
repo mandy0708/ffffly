@@ -42,3 +42,7 @@
 ## 2026-12-14 V20 发现东北创业案例
 
 当前运行目录 /srv/homepage/releases/project16-f2c07b0，上线提交 f2c07b0。保留 dark-58d11b3 与 release.conf.v19 可回滚。新项目 /work/northeastern-choice-branding 接入16张响应式图片；正式正文、主要页面与图片优化接口检查通过。
+
+## 2026-12-14 V21 项目介绍分组
+
+当前运行目录 /srv/homepage/releases/intro-5e6adcb，上线提交 5e6adcb。发现东北介绍使用三组圆点列表，正式正文验证通过。保留 project16-f2c07b0 与 release.conf.v20 可回滚。
