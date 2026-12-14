@@ -41,7 +41,7 @@ export function OrbitHome() {
     const draw = () => {
       const mobile = width < 700;
       const radiusX = mobile ? width * 0.66 : Math.min(width * 0.455, 860);
-      const radiusY = Math.min(height * (mobile ? 0.365 : 0.37), 430);
+      const radiusY = mobile ? Math.min(height * 0.365, 430) : Math.max(270, Math.min(height * 0.48, 430));
       cards.current.forEach((card, index) => {
         if (!card) return;
         const angle = phase.current + index * Math.PI * 2 / works.length - Math.PI / 2 + 0.16;

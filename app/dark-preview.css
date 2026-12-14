@@ -82,11 +82,11 @@
 .orbit-card:hover, .orbit-card:focus-visible { outline-color: #9b9d9b; }
 .orbit-card:hover .orbit-card-caption, .orbit-card:focus-visible .orbit-card-caption { opacity: 1; }
 .orbit-intro { position: absolute; z-index: 20; left: 50%; top: calc(50% + 22px); transform: translate(-50%,-50%); text-align: center; width: min(670px,60vw); pointer-events: none; }
-.orbit-eyebrow { margin: 0 0 26px; color: #a4a6a2; font-size: 12px; letter-spacing: .14em; font-weight: 400; }
-.orbit-intro h1 { margin: 0; font-size: clamp(48px,5.3vw,80px); line-height: 1.07; font-weight: 400; letter-spacing: -.065em; color: #f1f1ee; }
+.orbit-eyebrow { margin: 0 0 20px; color: #a4a6a2; font-size: 12px; letter-spacing: .14em; font-weight: 400; }
+.orbit-intro h1 { margin: 0; font-size: clamp(48px,5vw,74px); line-height: 1.07; font-weight: 400; letter-spacing: -.065em; color: #f1f1ee; }
 .orbit-intro h1 span { color: #959995; }
-.orbit-description { margin: 27px 0 0; color: #9fa29d; font-size: 15px; line-height: 1.85; font-weight: 400; letter-spacing: .025em; }
-.orbit-actions { display: flex; justify-content: center; align-items: center; gap: 12px; margin-top: 30px; }
+.orbit-description { margin: 22px 0 0; color: #9fa29d; font-size: 15px; line-height: 1.85; font-weight: 400; letter-spacing: .025em; }
+.orbit-actions { display: flex; justify-content: center; align-items: center; gap: 12px; margin-top: 24px; }
 .orbit-actions a { pointer-events: auto; display: inline-flex; align-items: center; justify-content: center; height: 45px; padding: 0 22px; border-radius: 999px; font-size: 13px; transition: background .2s, color .2s, border-color .2s; }
 .orbit-primary { background: #ecece8; color: #171819; }
 .orbit-primary:hover { background: #fff; }
