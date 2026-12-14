@@ -1127,3 +1127,10 @@ a.project-meta-item .value:hover { opacity: 0.7; }
 .contact-block .contact-item .label { color: rgba(255, 255, 255, 0.88); text-shadow: 0 0 26px rgba(0, 0, 0, 0.26); }
 .contact-block .contact-item a { color: #fff; text-shadow: 0 0 28px rgba(0, 0, 0, 0.28); }
 .contact-block .contact-qr { border-color: rgba(255, 255, 255, 0.7); background: #fff; }
+
+/* Optional grouped responsibilities within the project introduction. */
+.project-narrative-groups { display: grid; gap: 22px; margin: 26px 0; }
+.project-narrative-group h2 { margin: 0 0 10px; color: var(--ink); font-size: 15px; font-weight: 500; line-height: 1.5; }
+.project-narrative-group ul { margin: 0; padding-left: 1.15em; list-style: disc; color: var(--ink-60); font-size: 14px; line-height: 1.85; }
+.project-narrative-group li + li { margin-top: 6px; }
+.project-narrative-group li::marker { color: var(--ink-40); font-size: .75em; }

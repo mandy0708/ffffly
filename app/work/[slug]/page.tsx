@@ -73,6 +73,16 @@ export default async function WorkProjectPage({ params }: PageProps<"/work/[slug
             {project.narrative.map((paragraph) => (
               <p key={paragraph.slice(0, 12)}>{paragraph}</p>
             ))}
+            {project.narrativeGroups && (
+              <div className="project-narrative-groups">
+                {project.narrativeGroups.map((group) => (
+                  <section className="project-narrative-group" key={group.title}>
+                    <h2>{group.title}</h2>
+                    <ul>{group.items.map((item) => <li key={item}>{item}</li>)}</ul>
+                  </section>
+                ))}
+              </div>
+            )}
             {!project.hideYearInBody && <p>{project.year}</p>}
           </div>
         </div>
