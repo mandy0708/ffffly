@@ -1,0 +1,40 @@
+# 官网部署
+
+正式地址为 https://zhangman.net ，www.zhangman.net 也指向同一服务。2026-11-26 起由阿里云中国香港 ECS 提供服务。
+
+- 公网地址为 47.243.51.187。
+- 网站目录为 /srv/homepage/app，服务账号为 homepage。
+- Node.js 24 运行 Next.js，通过 Nginx 提供 HTTPS。
+- systemd 服务为 homepage 和 nginx，均已启用开机启动。
+- 证书由 Certbot 管理，homepage-certbot-renew.timer 每天检查两次。
+- 根域名 A 记录指向 47.243.51.187，www 的 CNAME 指向 zhangman.net。
+- Vercel 保留原部署。推送 GitHub 不会自动更新香港 ECS，需要继续部署服务器。
+- 当前服务器按月订阅，控制台显示到期时间为 2026-12-26 23:59:59，手动续费。
+
+## 后续发布
+
+通过本地私钥连接 root@47.243.51.187。在服务器中使用 homepage 账号拉取已经推送至 GitHub main 的代码，在 /srv/homepage/app 安装依赖并构建。构建期间应先备份现有 .next 目录，或在独立发布目录构建成功后再切换，避免影响正在运行的版本。构建验证通过后重启 homepage 服务，核验首页、作品页、About、Sketchbook、/ycard 和 /metacircle.html，再按 VERSIONS.md 登记版本并推送版本标签。
+
+私钥保留在本机，已由 .gitignore 排除。
+
+## 2026-11-26 连接排查
+
+旧 IP 8.218.111.50 国内大面积超时，已更换为 47.243.51.187。定向 HTTPS 测试电信 90/95、联通 88/91、移动 14/98、海外 45/45 成功。移动直连 HTTP 96/98 收到 404 响应，证明多数移动节点可达服务器，但 HTTPS 问题尚未解决，不能宣称全国完全恢复。
+
+## 2026-12-12 V17 发布与图片诊断
+
+当前运行目录 /srv/homepage/releases/filter-69e8f36，由 /etc/systemd/system/homepage.service.d/release.conf 指定，原 app 目录保留回滚。后续请以 systemctl cat homepage 显示的运行目录为准。
+
+美植葆详情页 11 张原图合计 11.5 MiB，画廊使用原生 img，未按屏幕生成缩图。04.jpg 实测 1,977,224 字节、14.49 秒、136,485 B/s，与 1 Mbps 带宽相符。同图经 Next 图片优化接口 w=1080&q=75、WebP 后 53,444 字节、1.93 秒。当前仅上线选中文字修复，图片优化尚未改动。
+
+## 2026-12-12 V18 响应式图片
+
+当前运行目录 /srv/homepage/releases/gallery-67bb823，由 homepage.service.d/release.conf 指定。上一版本 filter-69e8f36 保留，可切换该配置回滚。质量白名单为 75/85，详情图使用 85；prebuild 自动生成 lib/gallery-image-dimensions.json，使用开发依赖 sharp 读取原始尺寸。Next 图片优化结果保存在运行目录 .next/cache/images，后续发布可保留此缓存以减少首次生成等待。
+
+正式域名样本 meizhibao-branding/04.jpg 在 w=1080&q=85、Accept:image/webp 下为 87,346 字节，实测 1.08 秒；原图 1,977,224 字节，原测 14.49 秒。仅为该样本及本次网络结果，不代表所有图片固定速度。14 个公开作品详情页及 4 个主要页面返回 200；3 个 hidden 作品返回 404 符合既有规则。
+
+## 2026-12-14 V19 暗黑版
+
+当前运行目录 /srv/homepage/releases/dark-58d11b3，上线提交 58d11b3。保留 V18 目录 gallery-67bb823 与 release.conf.v18 可回滚。依赖复用 V18 node_modules，图片缓存使用硬链接保留。
+
+保留原布局，新增暗黑配色、Portfolio 四图轮播、电话与邮箱复制提示、联系入口悬停色；Capabilities 恢复白色悬停。主页、Work、About、Sketchbook、ycard、metacircle.html 与作品详情 HTTPS 检查通过。
