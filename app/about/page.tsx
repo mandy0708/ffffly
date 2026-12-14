@@ -1,3 +1,4 @@
+import { CopyContact } from "@/components/site/copy-contact";
 import type { Metadata } from "next";
 import Image from "next/image";
 import wechatQr from "@/public/images/about/wechat-qr.jpg";
@@ -186,11 +187,11 @@ export default function AboutPage() {
         <div className="contact-block">
           <div className="contact-item">
             <span className="label">Email</span>
-            <a href="mailto:zh-man@163.com">zh-man@163.com</a>
+            <CopyContact value="zh-man@163.com" label="邮箱" href="mailto:zh-man@163.com">zh-man@163.com</CopyContact>
           </div>
           <div className="contact-item" id="phone">
             <span className="label">Phone</span>
-            <a href="tel:18601005787">186 0100 5787</a>
+            <CopyContact value="18601005787" label="电话" href="tel:18601005787">186 0100 5787</CopyContact>
           </div>
           <div className="contact-item" id="wechat">
             <span className="label">WeChat</span>

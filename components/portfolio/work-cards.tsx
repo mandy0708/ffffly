@@ -1,5 +1,6 @@
 "use client";
 
+import { coverImages } from "@/lib/work-images";
 import sketchbookImage from "@/public/images/gradients/portfolio-sketchbook.jpg";
 import contactImage from "@/public/images/gradients/portfolio-content me.png";
 import brandImage from "@/public/images/portfolio/brand-bag.jpg";
@@ -27,7 +28,8 @@ export function WorkCards() {
         href="/work"
         image={brandImage}
         mobileImage={brandImageMobile}
-        imageAlt="Branded tote bag with a purple geometric pattern"
+        slides={[brandImage, coverImages["zhipu-brand-upgrade"], coverImages["emonster-branding"], coverImages["4paradigm-mahjong"]]}
+        imageAlt="Selected brand design projects"
         objectPosition="center 65%"
         title="Portfolio"
         subtitle="Building brands from positioning to system."

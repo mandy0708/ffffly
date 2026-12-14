@@ -80,6 +80,7 @@ export function ContactDock() {
             {links.map((link) => (
               <a
                 className="contact-item-link"
+                data-contact={link.key}
                 href={link.href}
                 key={link.key}
                 target={link.key === "behance" ? "_blank" : undefined}

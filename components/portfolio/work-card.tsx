@@ -9,6 +9,7 @@ type WorkCardProps = {
   href: string;
   image?: StaticImageData;
   mobileImage?: StaticImageData;
+  slides?: StaticImageData[];
   video?: string;
   imageAlt: string;
   objectPosition?: string;
@@ -25,6 +26,7 @@ export function WorkCard({
   href,
   image,
   mobileImage,
+  slides,
   video,
   imageAlt,
   objectPosition,
@@ -44,7 +46,15 @@ export function WorkCard({
       onClick={onActivate ? (event) => { event.preventDefault(); onActivate(); } : undefined}
     >
       <div className="card-art">
-        {video ? (
+        {slides?.length ? (
+          <div className="portfolio-slideshow" aria-hidden="true">
+            {slides.map((slide, index) => (
+              <div className="portfolio-slide" key={slide.src} style={{ animationDelay: `${index * 4 - 16}s` }}>
+                <Image src={slide} alt="" fill sizes="(max-width: 900px) 90vw, 290px" style={{ objectFit: "cover", objectPosition: index === 0 ? objectPosition : "center" }} />
+              </div>
+            ))}
+          </div>
+        ) : video ? (
           <video
             src={video}
             aria-label={imageAlt}
