@@ -38,3 +38,7 @@
 当前运行目录 /srv/homepage/releases/dark-58d11b3，上线提交 58d11b3。保留 V18 目录 gallery-67bb823 与 release.conf.v18 可回滚。依赖复用 V18 node_modules，图片缓存使用硬链接保留。
 
 保留原布局，新增暗黑配色、Portfolio 四图轮播、电话与邮箱复制提示、联系入口悬停色；Capabilities 恢复白色悬停。主页、Work、About、Sketchbook、ycard、metacircle.html 与作品详情 HTTPS 检查通过。
+
+## 2026-12-14 V20 发现东北创业案例
+
+当前运行目录 /srv/homepage/releases/project16-f2c07b0，上线提交 f2c07b0。保留 dark-58d11b3 与 release.conf.v19 可回滚。新项目 /work/northeastern-choice-branding 接入16张响应式图片；正式正文、主要页面与图片优化接口检查通过。
