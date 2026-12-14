@@ -46,3 +46,7 @@
 ## 2026-12-14 V21 项目介绍分组
 
 当前运行目录 /srv/homepage/releases/intro-5e6adcb，上线提交 5e6adcb。发现东北介绍使用三组圆点列表，正式正文验证通过。保留 project16-f2c07b0 与 release.conf.v20 可回滚。
+
+## V22 联合创始人身份更正
+
+当前运行目录 /srv/homepage/releases/cofounder-d8ad972，实际提交 0815202。复用此前未启用的构建目录。保留 intro-5e6adcb 与 release.conf.v21 可回滚。正式正文验证通过。
