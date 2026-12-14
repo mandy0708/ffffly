@@ -16,7 +16,10 @@ import emonsterBranding from "@/public/images/work/emonster-branding.jpg";
 import meizhibaoBranding from "@/public/images/work/meizhibao-branding.jpg";
 import yuanhuanIntelligent from "@/public/images/work/yuanhuan-intelligent.jpg";
 
+import northeasternChoice from "@/public/images/work/northeastern-choice-branding.jpg";
+
 export const coverImages = {
+  "northeastern-choice-branding": northeasternChoice,
   "zhipu-brand-upgrade": zhipuBrandUpgrade,
   "zhipu-agent-openday": zhipuAgentOpenday,
   "zhipu-foundation-model": zhipuFoundationModel,
