@@ -65,7 +65,7 @@ export function RelatedWorks({ projects }: { projects: RelatedProject[] }) {
             <div className="project-related-image">
               <Image src={related.image} alt={related.title} fill sizes="(max-width: 640px) 45vw, 280px" style={{ objectFit: "cover" }} />
             </div>
-            <span className="project-related-tag">{related.tag} · {related.year}</span>
+            <span className="project-related-tag">{related.tag}{related.year && ` · ${related.year}`}</span>
             <span className="project-related-title">{related.title}</span>
           </Link>
         ))}

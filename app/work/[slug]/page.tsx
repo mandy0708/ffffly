@@ -46,7 +46,7 @@ export default async function WorkProjectPage({ params }: PageProps<"/work/[slug
       <SiteNav />
       <div className="site-main project-detail">
         <div className="project-title-block">
-          <span className="project-tag">{project.tag} · {project.year}</span>
+          <span className="project-tag">{project.tag}{project.year && ` · ${project.year}`}</span>
           <h1>{project.title}</h1>
         </div>
 
@@ -83,7 +83,7 @@ export default async function WorkProjectPage({ params }: PageProps<"/work/[slug
                 ))}
               </div>
             )}
-            {!project.hideYearInBody && <p>{project.year}</p>}
+            {!project.hideYearInBody && project.year && <p>{project.year}</p>}
           </div>
         </div>
 
