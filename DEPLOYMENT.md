@@ -50,3 +50,9 @@
 ## V22 联合创始人身份更正
 
 当前运行目录 /srv/homepage/releases/cofounder-d8ad972，实际提交 0815202。复用此前未启用的构建目录。保留 intro-5e6adcb 与 release.conf.v21 可回滚。正式正文验证通过。
+
+## 2026-12-15 V23 Sketchbook 与 AI 入口
+
+当前运行目录 /srv/homepage/releases/sketchbook-335fc8f，实际上线提交 335fc8f。保留 cofounder-d8ad972 与 release.conf.v22 可回滚，复用既有依赖及图片缓存。Work 与 Sketchbook 按请求参数服务端渲染，点击筛选通过 History API 更新 URL，无需整页刷新。
+
+素材同步说明见 SKETCHBOOK.md；Finder 蓝标在本机写入清单，Linux 仅使用生成后的媒体与 JSON，不需要 FFmpeg。当前50张图片、4个视频，共22件 With AI。正式9种筛选、首页AI入口、视频Range 206和封面优化均验证通过，About、ycard、metacircle.html与既有项目回归200。
