@@ -20,7 +20,7 @@ export function MediaLightbox({ item, onClose }: { item: SketchbookMedia; onClos
       {item.kind === 'image'
         ? <Image src={item.src} alt={item.alt} width={item.width} height={item.height} sizes="95vw" quality={85} />
         : <video src={item.src} poster={item.poster} autoPlay controls playsInline loop={item.kind === 'loop'} muted={item.kind === 'loop'} aria-label={item.alt} />}
-      <p>{item.alt}{item.withAI && <span className="media-ai-caption">With AI</span>}</p>
+      <p>{item.alt}</p>
     </div>
   </dialog>;
 }

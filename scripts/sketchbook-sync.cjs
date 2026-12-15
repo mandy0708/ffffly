@@ -10,15 +10,14 @@ const root = path.join(__dirname, '..');
 const sourceRoot = process.argv[2] ? path.resolve(process.argv[2]) : path.join(root, 'public/images');
 const output = path.join(root, 'public/images/sketchbook-media');
 const orderFile = path.join(root, 'lib/sketchbook-sources.json');
-const AUTO_LOOP_MAX_SECONDS = 20;
 const folders = { graphic: 'sketchbook-graphic', motion: 'sketchbook-motion&video' };
 function command(name, args) { return execFileSync(name, args, { maxBuffer: 32 * 1024 * 1024, stdio: ['pipe','pipe','pipe'] }); }
-function blueTag(file) {
+function finderTags(file) {
   try {
     const hex = command('xattr', ['-px', 'com.apple.metadata:_kMDItemUserTags', file]).toString().replace(/\s/g, '');
     const tags = JSON.parse(execFileSync('plutil', ['-convert', 'json', '-o', '-', '--', '-'], { input: Buffer.from(hex, 'hex') }));
-    return tags.some(tag => tag.endsWith('\n4'));
-  } catch { return false; }
+    return { withAI: tags.some(tag => tag.endsWith('\n4')), video: tags.some(tag => tag.endsWith('\n6')) };
+  } catch { return { withAI: false, video: false }; }
 }
 async function exists(file) { try { await fs.access(file); return true; } catch { return false; } }
 async function main() {
@@ -37,8 +36,9 @@ async function main() {
     if (!await exists(source)) throw new Error(`Missing source (remove its entry from sketchbook-sources.json if intentional): ${source}`);
     const bytes = await fs.readFile(source);
     const id = `${item.form}-${crypto.createHash('sha256').update(item.file).update(bytes).digest('hex').slice(0,12)}`;
-    const isVideo = /\.(mp4|mov|webm)$/i.test(item.file);
-    const base = { id, form: item.form, withAI: blueTag(source), alt: item.title || path.parse(item.file).name };
+    const isVideo = /\.(mp4|mov|webm)$/i.test(item.file) || (item.form === 'motion' && /\.gif$/i.test(item.file));
+    const tags = finderTags(source);
+    const base = { id, form: item.form, withAI: tags.withAI, alt: item.title || path.parse(item.file).name };
     if (isVideo) {
       const info = JSON.parse(command('ffprobe', ['-v','quiet','-show_streams','-show_format','-of','json',source]));
       const stream = info.streams.find(stream => stream.codec_type === 'video');
@@ -46,10 +46,10 @@ async function main() {
       const rotated = Math.abs(rotation) % 180 === 90;
       const width = rotated ? stream.height : stream.width, height = rotated ? stream.width : stream.height;
       const duration = Number(info.format.duration);
-      const kind = item.playback || (duration <= AUTO_LOOP_MAX_SECONDS ? 'loop' : 'video');
+      const kind = tags.video ? 'video' : (item.playback || 'loop');
       if (!['loop','video'].includes(kind)) throw new Error(`Invalid playback for ${item.file}`);
       const target = path.join(output, `${id}.mp4`);
-      if (!await exists(target)) command('ffmpeg', ['-v','error','-y','-i',source,'-map','0:v:0','-map','0:a?','-vf',"scale='min(1920,iw)':-2",'-c:v','libx264','-preset','medium','-crf','20','-threads','2','-pix_fmt','yuv420p','-c:a','aac','-b:a','160k','-movflags','+faststart',target]);
+      if (!await exists(target)) command('ffmpeg', ['-v','error','-y','-i',source,'-map','0:v:0','-map','0:a?','-vf',"scale='trunc(min(1920,iw)/2)*2':-2",'-c:v','libx264','-preset','medium','-crf','20','-threads','2','-pix_fmt','yuv420p','-c:a','aac','-b:a','160k','-movflags','+faststart',target]);
       const posterPath = path.join(output, `${id}-poster.webp`);
       if (item.poster) {
         await sharp(path.join(sourceRoot, folders[item.form], item.poster)).rotate().resize({width:1600,withoutEnlargement:true}).webp({quality:88}).toFile(posterPath);

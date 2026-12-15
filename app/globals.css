@@ -1147,8 +1147,7 @@ a.project-meta-item .value:hover { opacity: 0.7; }
 .sketchbook-results { width: 100%; min-height: 400px; }
 .sketchbook-media-button { position: relative; display: block; border: 0; padding: 0; width: 100%; height: 100%; background: var(--surface); color: var(--ink); cursor: zoom-in; overflow: hidden; border-radius: inherit; }
 .sketchbook-media-button img, .sketchbook-media-button video { display: block; width: 100%; height: 100%; object-fit: contain; }
-.sketchbook-ai-badge { position: absolute; z-index: 2; top: 12px; left: 12px; padding: 5px 9px; border-radius: 999px; background: #101112c9; color: #fff; font-size: 10px; line-height: 1.4; backdrop-filter: blur(8px); pointer-events: none; }
-.sketchbook-motion-grid { width: 100%; display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: flex-start; gap: 24px; }
+.sketchbook-motion-grid { width: 100%; display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: center; gap: 24px; }
 .sketchbook-motion-item { flex: 0 0 auto; width: calc(var(--motion-row-height) * var(--media-ratio)); max-width: 100%; aspect-ratio: var(--media-ratio); border-radius: 10px; overflow: hidden; }
 .sketchbook-motion-item .sketchbook-media-button { cursor: pointer; }
 .sketchbook-motion-item img, .sketchbook-motion-item video { object-fit: contain; }
@@ -1162,7 +1161,6 @@ a.project-meta-item .value:hover { opacity: 0.7; }
 .media-lightbox-content { width: fit-content; max-width: 100%; text-align: center; }
 .media-lightbox-content img, .media-lightbox-content video { display: block; width: auto; height: auto; max-width: min(95vw,1600px); max-height: calc(100dvh - 140px); margin: auto; object-fit: contain; }
 .media-lightbox-content p { margin: 16px 0 0; font-size: 12px; color: #c7c7c7; overflow-wrap: anywhere; }
-.media-ai-caption { margin-left: 12px; font-size: 11px; opacity: .7; }
 .media-lightbox-close { position: absolute; top: 16px; right: 20px; z-index: 3; display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 1px solid #ffffff40; border-radius: 50%; background: #161718; color: #fff; cursor: pointer; }
 @media (min-width: 721px) { .browse-heading h1 { white-space: nowrap; } }
 @media (max-width: 720px) {
@@ -1173,9 +1171,24 @@ a.project-meta-item .value:hover { opacity: 0.7; }
  .sketchbook-filters .work-filter { justify-content: center; flex-wrap: nowrap; }
  .sketchbook-motion-item { width: 100%; max-width: 100%; }
  .sketchbook-motion-grid { gap: 20px; }
- .sketchbook-ai-badge { top: 8px; left: 8px; font-size: 9px; padding: 4px 7px; }
  .media-lightbox { padding: 64px 12px 20px; }
 }
 @media (min-width: 641px) { .top-nav, .site-nav { width: 530px; } }
 /* The former Culture & IP home card is now a useful AI entry on phones too. */
 @media (max-width: 720px) { .card-culture { display: block; order: 2; } }
+
+/* Independent AI switch: restrained by default, expressive on hover/active. */
+.ai-filter-switch { position: relative; isolation: isolate; display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 55px; padding: 6px 23px 6px 18px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--ink-55); font-size: 14px; font-weight: 500; cursor: pointer; transition: border-color .25s ease, background .25s ease, color .25s ease, box-shadow .25s ease; }
+.ai-filter-spark { position: relative; display: grid; place-items: center; width: 28px; height: 28px; flex: 0 0 28px; }
+.ai-filter-spark svg { width: 28px; height: 28px; opacity: .42; filter: saturate(.35); transform: scale(.83) rotate(-12deg); transition: transform .35s cubic-bezier(.22,1,.36,1), opacity .25s ease, filter .25s ease; }
+.ai-spark-satellite, .ai-spark-dot { opacity: 0; transform-origin: center; transform: scale(.6); transition: opacity .25s ease, transform .35s cubic-bezier(.22,1,.36,1); }
+.ai-filter-switch[aria-checked="true"] { color: var(--ink); border-color: #b6a0df80; background: linear-gradient(115deg,#83dfdd12,#b18af01f 55%,#f2a1cb15),var(--surface); box-shadow: inset 0 0 0 1px #cfb9ff09,0 0 22px #9c74e510; }
+.ai-filter-switch[aria-checked="true"] .ai-filter-spark svg { opacity: 1; filter: saturate(1.2) drop-shadow(0 0 5px #ac8ce864); transform: scale(1.12) rotate(0); }
+.ai-filter-switch[aria-checked="true"] .ai-spark-satellite, .ai-filter-switch[aria-checked="true"] .ai-spark-dot { opacity: 1; transform: scale(1); }
+@media (hover: hover) {
+ .ai-filter-switch:hover { color: var(--ink); border-color: #b6a0df66; background-color: var(--surface-alt); }
+ .ai-filter-switch:hover .ai-filter-spark svg { opacity: 1; filter: saturate(1.2) drop-shadow(0 0 7px #ac8ce880); transform: scale(1.22) rotate(10deg); }
+ .ai-filter-switch:hover .ai-spark-satellite, .ai-filter-switch:hover .ai-spark-dot { opacity: 1; transform: scale(1); }
+}
+.ai-filter-switch:focus-visible { outline: 2px solid #c6b3f4; outline-offset: 4px; }
+@media (prefers-reduced-motion: reduce) { .ai-filter-switch, .ai-filter-spark svg, .ai-spark-satellite, .ai-spark-dot { transition: none; } }

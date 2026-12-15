@@ -6,7 +6,7 @@
 
 - `public/images/sketchbook-graphic`：平面作品。
 - `public/images/sketchbook-motion&video`：动态与视频。
-- Finder **蓝色标签**表示 With AI，多色标签中包含蓝色也有效。未标蓝的文件不会被自动推断为 AI。
+- Finder **蓝色标签**表示 With AI；**红色标签**表示视频（列表只展示封面，点击放大后播放）。可同时添加红色和蓝色。未标蓝的文件不会被自动推断为 AI。
 
 修改素材或标签后，在本项目运行：
 
@@ -23,10 +23,10 @@ npm run sketchbook:sync -- /Users/zhangman/Development/homepage/public/images
 每项必须有 `form`（`graphic` 或 `motion`）和 `file`（源文件名），可选：
 
 - `title`：显示/无障碍标题，默认文件名。
-- `playback`：`loop` 短循环或 `video` 长视频，覆盖自动判断。
+- `playback`：未打红标时，可用 `loop` 或 `video` 手动指定播放方式；红色标签优先。
 - `poster`：与视频同目录的指定封面文件名；未指定时截取第 0.5 秒。
 
-自动判断阈值在 `scripts/sketchbook-sync.cjs` 的 `AUTO_LOOP_MAX_SECONDS`，默认 20 秒。封面文件不会被额外当成一件作品。
+有红标的媒体始终作为点击播放的视频；无红标默认短循环，不再按时长判断。动态目录中的 GIF 会转换为可按视口暂停的循环视频。封面文件不会被额外当成一件作品。
 
 `lib/sketchbook-media.json` 为同步生成的数据（包括蓝标、尺寸、时长、封面），请通过源配置与同步命令更新。
 
@@ -34,6 +34,7 @@ npm run sketchbook:sync -- /Users/zhangman/Development/homepage/public/images
 
 - 桌面动态行高：`lib/sketchbook-media.ts` 的 `MOTION_ROW_HEIGHT`，默认 400。
 - 首页 AI 封面：`components/portfolio/work-cards.tsx` 顶部的 `aiPracticeCover` 导入。
-- `/sketchbook` → Graphic + All。
-- `/sketchbook?tag=motion&ai=1` → Motion & Video + With AI。
+- `/sketchbook` → Graphic，With AI 开关关闭。
+- `/sketchbook?tag=motion&ai=1` → Motion & Video，With AI 开关开启。
+- 图片与视频不显示 AI 角标；AI 信息只用于筛选。
 - Work 原分类参数 `category` 保留，分类与作品数据未改。

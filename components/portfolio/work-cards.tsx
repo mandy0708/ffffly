@@ -7,7 +7,7 @@ import brandImage from "@/public/images/portfolio/brand-bag.jpg";
 import brandImageMobile from "@/public/images/portfolio/brand-bag-phone.png";
 import aboutImage from "@/public/images/portfolio/about-me.jpg";
 // Replace this asset import to change the AI in Practice homepage cover.
-import aiPracticeCover from "@/public/images/sketchbook-media/graphic-fa0c968846a1.webp";
+import aiPracticeCover from "@/public/images/home/ai-in-practice-cat.webp";
 import { WorkCard } from "@/components/portfolio/work-card";
 import { AwardsBadgeCard } from "@/components/portfolio/awards-badge-card";
 
@@ -57,7 +57,7 @@ export function WorkCards() {
         className="card-culture"
         href="/sketchbook?tag=motion&ai=1"
         image={aiPracticeCover}
-        imageAlt="AI visual exploration"
+        imageAlt="A knitted cat skiing through snow"
         title="AI in Practice"
       />
 

@@ -528,7 +528,7 @@
     "form": "motion",
     "withAI": true,
     "alt": "MetaCircle_logo",
-    "kind": "loop",
+    "kind": "video",
     "width": 1920,
     "height": 1080,
     "duration": 13,
@@ -546,5 +546,17 @@
     "duration": 7.033333,
     "src": "/images/sketchbook-media/motion-b4b858e9dead.mp4",
     "poster": "/images/sketchbook-media/motion-b4b858e9dead-poster.webp"
+  },
+  {
+    "id": "motion-233b33f9f44d",
+    "form": "motion",
+    "withAI": false,
+    "alt": "Gemini_Generated_Gif_zgxe1czgxe1czgxe (1)",
+    "kind": "loop",
+    "width": 360,
+    "height": 640,
+    "duration": 3,
+    "src": "/images/sketchbook-media/motion-233b33f9f44d.mp4",
+    "poster": "/images/sketchbook-media/motion-233b33f9f44d-poster.webp"
   }
 ]
