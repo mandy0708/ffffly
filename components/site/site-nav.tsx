@@ -1,19 +1,13 @@
 "use client";
 
 import Link from "next/link";
-import { usePathname } from "next/navigation";
+import { NavigationLinks } from "@/components/site/navigation-links";
 import { useState } from "react";
 import { ArrowUpRight } from "lucide-react";
 
-const links = [
-  { href: "/", label: "Home" },
-  { href: "/work", label: "Work" },
-  { href: "/sketchbook", label: "Sketchbook" },
-  { href: "/about", label: "About" },
-];
+
 
 export function SiteNav() {
-  const pathname = usePathname();
   const [open, setOpen] = useState(false);
 
   return (
@@ -24,11 +18,7 @@ export function SiteNav() {
         <span />
       </button>
       <div className="site-nav-links">
-        {links.map((link) => (
-          <Link key={link.href} href={link.href} data-active={pathname === link.href} onClick={() => setOpen(false)}>
-            {link.label}
-          </Link>
-        ))}
+        <NavigationLinks onNavigate={() => setOpen(false)} />
       </div>
       <Link className="site-nav-cta" href="/about#contact" onClick={() => setOpen(false)}>
         <span className="nav-cta-label">Let&apos;s talk</span>

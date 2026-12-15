@@ -1,6 +1,8 @@
 "use client";
 
 import Image from "next/image";
+import { FilterPills } from "./filter-pills";
+import { BrowseHeading } from "./browse-heading";
 import { useEffect, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import type { StaticImageData } from "next/image";
@@ -24,7 +26,14 @@ export type WorkProject = {
   comingSoon?: boolean;
 };
 
-const CATEGORIES = ["All Projects", "Branding", "Marketing", "Culture&IP", "Packaging"];
+const CATEGORIES = ["All Projects", "Branding", "Marketing", "Culture&IP", "Packaging"] as const;
+const SUBTITLES: Record<string,string> = {
+  "All Projects": "从品牌定位到视觉系统，为 AI 公司打造品牌",
+  Branding: "品牌定位、视觉识别与设计系统",
+  Marketing: "品牌发布、活动与传播视觉",
+  "Culture&IP": "企业文化、IP 形象与周边设计",
+  Packaging: "包装与实物设计，把品牌带到用户手中",
+};
 
 // Under the Branding filter, 4Paradigm should lead ahead of Zhipu — the
 // reverse of their order in "All Projects" — so this list overrides it there.
@@ -42,8 +51,13 @@ const BRANDING_ORDER = [
 export function WorkGrid({ projects }: { projects: WorkProject[] }) {
   const searchParams = useSearchParams();
   const requested = searchParams.get("category");
-  const initial = requested && CATEGORIES.includes(requested) ? requested : CATEGORIES[0];
-  const [active, setActive] = useState(initial);
+  const active = requested && CATEGORIES.some(category => category === requested) ? requested : CATEGORIES[0];
+  function selectCategory(category: string) {
+    const url = new URL(window.location.href);
+    if (category === CATEGORIES[0]) url.searchParams.delete('category');
+    else url.searchParams.set('category', category);
+    window.history.pushState(null, '', `${url.pathname}${url.search}${url.hash}`);
+  }
   const [showComingSoon, setShowComingSoon] = useState(false);
 
   useEffect(() => {
@@ -61,17 +75,9 @@ export function WorkGrid({ projects }: { projects: WorkProject[] }) {
 
   return (
     <>
-      <div className="work-filter" role="tablist" aria-label="Filter projects by category">
-        {CATEGORIES.map((category) => (
-          <button
-            key={category}
-            type="button"
-            data-active={category === active}
-            onClick={() => setActive(category)}
-          >
-            {category}
-          </button>
-        ))}
+      <BrowseHeading title="Projects & creative endeavors" subtitle={SUBTITLES[active]} />
+      <div className="browse-filters">
+        <FilterPills options={CATEGORIES.map(category => ({ value: category, label: category }))} value={active} onChange={selectCategory} label="Project category" />
       </div>
 
       <div className="work-grid">

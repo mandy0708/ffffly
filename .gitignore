@@ -46,3 +46,7 @@ yarn-error.log*
 next-env.d.ts
 
 .claude/
+
+# Local Sketchbook originals; website-ready media is in sketchbook-media.
+/public/images/sketchbook-graphic/
+/public/images/sketchbook-motion&video/

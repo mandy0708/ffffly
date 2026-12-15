@@ -6,8 +6,8 @@ import contactImage from "@/public/images/gradients/portfolio-content me.png";
 import brandImage from "@/public/images/portfolio/brand-bag.jpg";
 import brandImageMobile from "@/public/images/portfolio/brand-bag-phone.png";
 import aboutImage from "@/public/images/portfolio/about-me.jpg";
-import cultureImage from "@/public/images/portfolio/culture-cover.jpg";
-import cultureImageMobile from "@/public/images/portfolio/culture-cover-phone.jpeg";
+// Replace this asset import to change the AI in Practice homepage cover.
+import aiPracticeCover from "@/public/images/sketchbook-media/graphic-fa0c968846a1.webp";
 import { WorkCard } from "@/components/portfolio/work-card";
 import { AwardsBadgeCard } from "@/components/portfolio/awards-badge-card";
 
@@ -55,12 +55,10 @@ export function WorkCards() {
 
       <WorkCard
         className="card-culture"
-        href="/work?category=Culture%26IP"
-        image={cultureImage}
-        mobileImage={cultureImageMobile}
-        imageAlt="Backpack with 4Paradigm brand patches"
-        title="Culture & IP"
-        subtitle="Corporate culture, IP and merchandise design."
+        href="/sketchbook?tag=motion&ai=1"
+        image={aiPracticeCover}
+        imageAlt="AI visual exploration"
+        title="AI in Practice"
       />
 
       <div className="mandy-badge" aria-hidden="true">

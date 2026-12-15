@@ -1134,3 +1134,48 @@ a.project-meta-item .value:hover { opacity: 0.7; }
 .project-narrative-group ul { margin: 0; padding-left: 1.15em; list-style: disc; color: var(--ink-60); font-size: 14px; line-height: 1.85; }
 .project-narrative-group li + li { margin-top: 6px; }
 .project-narrative-group li::marker { color: var(--ink-40); font-size: .75em; }
+
+/* Work and Sketchbook share one heading/filter rhythm. */
+.browse-heading { width: 100%; margin: 12px 0 32px; text-align: center; }
+.browse-heading h1 { margin: 0; font-size: clamp(34px, 5vw, 52px); line-height: 1.35; font-weight: 400; letter-spacing: -.025em; }
+.browse-subtitle-space { min-height: 60px; padding-top: 18px; display: grid; place-items: start center; }
+.browse-subtitle { margin: 0; color: var(--ink-60); font-size: clamp(15px, 1.6vw, 17px); line-height: 1.75; }
+.browse-filters { width: 100%; display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 28px; margin-bottom: 56px; }
+.browse-filters .work-filter { margin: 0; width: auto; max-width: 100%; }
+.browse-filters .work-filter button { min-height: 40px; }
+.browse-filters button:focus-visible, .sketchbook-media-button:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; }
+.sketchbook-results { width: 100%; min-height: 400px; }
+.sketchbook-media-button { position: relative; display: block; border: 0; padding: 0; width: 100%; height: 100%; background: var(--surface); color: var(--ink); cursor: zoom-in; overflow: hidden; border-radius: inherit; }
+.sketchbook-media-button img, .sketchbook-media-button video { display: block; width: 100%; height: 100%; object-fit: contain; }
+.sketchbook-ai-badge { position: absolute; z-index: 2; top: 12px; left: 12px; padding: 5px 9px; border-radius: 999px; background: #101112c9; color: #fff; font-size: 10px; line-height: 1.4; backdrop-filter: blur(8px); pointer-events: none; }
+.sketchbook-motion-grid { width: 100%; display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: flex-start; gap: 24px; }
+.sketchbook-motion-item { flex: 0 0 auto; width: calc(var(--motion-row-height) * var(--media-ratio)); max-width: 100%; aspect-ratio: var(--media-ratio); border-radius: 10px; overflow: hidden; }
+.sketchbook-motion-item .sketchbook-media-button { cursor: pointer; }
+.sketchbook-motion-item img, .sketchbook-motion-item video { object-fit: contain; }
+.sketchbook-play { position: absolute; inset: 0; margin: auto; display: grid; place-items: center; width: 64px; height: 64px; padding-left: 4px; border: 1px solid #ffffff50; border-radius: 50%; background: #10111299; color: #fff; backdrop-filter: blur(10px); transition: transform .2s; }
+.sketchbook-media-button:hover .sketchbook-play { transform: scale(1.08); }
+.sketchbook-duration { position: absolute; bottom: 12px; right: 12px; padding: 3px 7px; border-radius: 5px; color: #fff; background: #101112bb; font-size: 11px; }
+.sketchbook-empty { padding: 80px 16px; text-align: center; color: var(--ink-55); font-size: 15px; }
+.media-lightbox { position: fixed; inset: 0; width: 100vw; max-width: none; height: 100dvh; max-height: none; margin: 0; padding: 60px 24px 24px; border: 0; background: #08090bf2; color: #f0f0ed; }
+.media-lightbox::backdrop { background: #000c; }
+.media-lightbox[open] { display: grid; place-items: center; }
+.media-lightbox-content { width: fit-content; max-width: 100%; text-align: center; }
+.media-lightbox-content img, .media-lightbox-content video { display: block; width: auto; height: auto; max-width: min(95vw,1600px); max-height: calc(100dvh - 140px); margin: auto; object-fit: contain; }
+.media-lightbox-content p { margin: 16px 0 0; font-size: 12px; color: #c7c7c7; overflow-wrap: anywhere; }
+.media-ai-caption { margin-left: 12px; font-size: 11px; opacity: .7; }
+.media-lightbox-close { position: absolute; top: 16px; right: 20px; z-index: 3; display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 1px solid #ffffff40; border-radius: 50%; background: #161718; color: #fff; cursor: pointer; }
+@media (min-width: 721px) { .browse-heading h1 { white-space: nowrap; } }
+@media (max-width: 720px) {
+ .browse-subtitle-space { min-height: 80px; }
+ .browse-heading { margin-bottom: 24px; }
+ .browse-filters { gap: 16px; margin-bottom: 40px; }
+ .sketchbook-filters { flex-direction: column; }
+ .sketchbook-filters .work-filter { justify-content: center; flex-wrap: nowrap; }
+ .sketchbook-motion-item { width: 100%; max-width: 100%; }
+ .sketchbook-motion-grid { gap: 20px; }
+ .sketchbook-ai-badge { top: 8px; left: 8px; font-size: 9px; padding: 4px 7px; }
+ .media-lightbox { padding: 64px 12px 20px; }
+}
+@media (min-width: 641px) { .top-nav, .site-nav { width: 530px; } }
+/* The former Culture & IP home card is now a useful AI entry on phones too. */
+@media (max-width: 720px) { .card-culture { display: block; order: 2; } }

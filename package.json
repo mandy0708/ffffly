@@ -7,7 +7,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "prebuild": "node scripts/gallery-dimensions.cjs"
+    "prebuild": "node scripts/gallery-dimensions.cjs",
+    "sketchbook:sync": "node scripts/sketchbook-sync.cjs"
   },
   "dependencies": {
     "figma-squircle": "^1.1.0",

@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import { Suspense } from "react";
 import { DotField } from "@/components/portfolio/dot-field";
 import { SiteNav } from "@/components/site/site-nav";
 import { SiteFooter } from "@/components/site/site-footer";
@@ -32,18 +31,15 @@ const projects: WorkProject[] = [
   })),
 ];
 
-export default function WorkPage() {
+export default async function WorkPage({ searchParams }: { searchParams: Promise<{ category?: string }> }) {
+  // Resolve query parameters on the server so the first response matches a deep link.
+  await searchParams;
   return (
     <main className="site-shell">
       <DotField fixed />
       <SiteNav />
       <div className="site-main">
-        <div className="work-intro">
-          <h1>My personal projects &amp; creative endeavors</h1>
-        </div>
-        <Suspense>
-          <WorkGrid projects={projects} />
-        </Suspense>
+        <WorkGrid projects={projects} />
       </div>
       <SiteFooter />
     </main>
