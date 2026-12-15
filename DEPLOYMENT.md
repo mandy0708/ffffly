@@ -56,3 +56,9 @@
 当前运行目录 /srv/homepage/releases/sketchbook-335fc8f，实际上线提交 335fc8f。保留 cofounder-d8ad972 与 release.conf.v22 可回滚，复用既有依赖及图片缓存。Work 与 Sketchbook 按请求参数服务端渲染，点击筛选通过 History API 更新 URL，无需整页刷新。
 
 素材同步说明见 SKETCHBOOK.md；Finder 蓝标在本机写入清单，Linux 仅使用生成后的媒体与 JSON，不需要 FFmpeg。当前50张图片、4个视频，共22件 With AI。正式9种筛选、首页AI入口、视频Range 206和封面优化均验证通过，About、ycard、metacircle.html与既有项目回归200。
+
+## 2026-12-15 V24 AI 开关与红标视频
+
+当前运行目录 /srv/homepage/releases/ai-switch-f790cd6，实际提交 f790cd6。保留 sketchbook-335fc8f 与 release.conf.v23 可回滚。
+
+Finder 红标优先将视频标记为点击播放，蓝标继续决定 With AI，不再按时长划分。当前55件素材、22件AI，其中MetaCircle_logo和HARBIN为视频封面模式。AI角标移除，动态行居中，首页猫图与独立星芒开关上线；四种筛选、主要页面及猫图资源验证通过。
