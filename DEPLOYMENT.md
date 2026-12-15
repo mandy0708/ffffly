@@ -62,3 +62,7 @@
 当前运行目录 /srv/homepage/releases/ai-switch-f790cd6，实际提交 f790cd6。保留 sketchbook-335fc8f 与 release.conf.v23 可回滚。
 
 Finder 红标优先将视频标记为点击播放，蓝标继续决定 With AI，不再按时长划分。当前55件素材、22件AI，其中MetaCircle_logo和HARBIN为视频封面模式。AI角标移除，动态行居中，首页猫图与独立星芒开关上线；四种筛选、主要页面及猫图资源验证通过。
+
+## 2026-12-15 V25 Sketchbook 交互调整
+
+当前运行目录 `/srv/homepage/releases/sketchbook-bd4bf44`，实际上线提交 `bd4bf44`。保留 `ai-switch-f790cd6` 与 `release.conf.v24` 可回滚，复用依赖及图片缓存。55 件素材中 21 件 With AI；校招图取消 AI，两个视频标注「创作中」。构建及类型检查通过，正式主要页面与四种筛选 HTTPS 200，校招图排除与两处视频标签验证通过。
