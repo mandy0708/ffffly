@@ -25,10 +25,14 @@ function LoopPreview({ item }: { item: SketchbookMedia }) {
   return <video ref={ref} src={item.src} poster={item.poster} muted loop playsInline preload="none" aria-label={item.alt} />;
 }
 
-export function SketchbookMediaCard({ item, onOpen, motion = false }: { item: SketchbookMedia; onOpen: () => void; motion?: boolean }) {
-  return <button type="button" className={`sketchbook-media-button${motion ? ' is-motion' : ''}`} onClick={onOpen} aria-label={`${item.kind === 'video' ? '播放视频' : '放大查看'}：${item.alt}`}>
-    {item.kind === 'loop' ? <LoopPreview item={item} /> : <Image src={item.poster || item.src} alt={item.alt} fill sizes={motion ? '(max-width: 720px) 100vw, 720px' : '(max-width: 720px) 50vw, (max-width: 1080px) 33vw, 350px'} quality={85} />}
+export function SketchbookMediaCard({ item, onOpen, motion = false, eager = false }: { item: SketchbookMedia; onOpen: () => void; motion?: boolean; eager?: boolean }) {
+  const content = <>
+    {item.kind === 'loop' ? <LoopPreview item={item} /> : <Image src={item.poster || item.src} alt={item.alt} fill sizes={motion ? '(max-width: 720px) 100vw, 720px' : '(max-width: 720px) 50vw, (max-width: 1080px) 33vw, 350px'} quality={85} loading={eager ? "eager" : "lazy"} />}
+    {item.kind === 'video' && <span className="sketchbook-status">创作中</span>}
     {item.kind === 'video' && <span className="sketchbook-play" aria-hidden="true"><Play size={26} fill="currentColor" /></span>}
     {motion && item.kind === 'video' && <span className="sketchbook-duration">{Math.floor((item.duration || 0) / 60)}:{String(Math.floor((item.duration || 0) % 60)).padStart(2,'0')}</span>}
-  </button>;
+  </>;
+  const className = `sketchbook-media-button${motion ? ' is-motion' : ''}`;
+  if (item.kind !== 'video') return <div className={className}>{content}</div>;
+  return <button type="button" className={className} onClick={onOpen} aria-label={`播放视频：${item.alt}`}>{content}</button>;
 }

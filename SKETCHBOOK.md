@@ -38,3 +38,7 @@ npm run sketchbook:sync -- /Users/zhangman/Development/homepage/public/images
 - `/sketchbook?tag=motion&ai=1` → Motion & Video，With AI 开关开启。
 - 图片与视频不显示 AI 角标；AI 信息只用于筛选。
 - Work 原分类参数 `category` 保留，分类与作品数据未改。
+
+- 图片与短循环动态仅保留轻微悬停放大，不打开弹窗；只有视频点击播放。
+- Graphic 保留原始排序，仅 Mixed 第四张使用 `lib/sketchbook-media.ts` 的 `MIXED_OPENING_IMAGE`，让两种模式首屏有一张差异；动态作品仍严格按数据顺序。
+- 瀑布流不再等待滚动触发显示，每列前三张提前加载，其余图片由浏览器懒加载。

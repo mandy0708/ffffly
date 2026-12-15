@@ -1,11 +1,9 @@
 "use client";
 
-import { useEffect, useMemo, useRef, useSyncExternalStore } from "react";
+import { useMemo, useSyncExternalStore } from "react";
 import type { SketchbookMedia } from "@/lib/sketchbook-media";
 import { SketchbookMediaCard } from "./sketchbook-media-card";
 
-const STAGGER_STEP = 0.08;
-const STAGGER_MAX_INDEX = 5;
 const GAP_RATIO = 0.02;
 
 const BREAKPOINTS = [
@@ -52,45 +50,23 @@ function distributeColumns(images: SketchbookMedia[], columnCount: number) {
 
 export function SketchbookMasonry({ images, onOpen }: { images: SketchbookMedia[]; onOpen: (item: SketchbookMedia) => void }) {
   const columnCount = useSyncExternalStore(subscribeColumns, getColumnCount, () => 4);
-  const itemRefs = useRef(new Map<string, HTMLDivElement>());
 
 
   const columns = useMemo(() => distributeColumns(images, columnCount), [images, columnCount]);
-
-  useEffect(() => {
-    const observer = new IntersectionObserver(
-      (entries) => {
-        for (const entry of entries) {
-          if (!entry.isIntersecting) continue;
-          entry.target.classList.add("is-in");
-          observer.unobserve(entry.target);
-        }
-      },
-      { threshold: 0.15, rootMargin: "0px 0px -10% 0px" },
-    );
-
-    itemRefs.current.forEach((el) => observer.observe(el));
-    return () => observer.disconnect();
-  }, [columns]);
 
   return (
     <div className="sketchbook-masonry">
       {columns.map((column, columnIndex) => (
         <div className="sketchbook-column" key={columnIndex}>
-          {column.map(({ image, originalIndex }) => (
+          {column.map(({ image }, index) => (
             <div
               className="sketchbook-item"
               key={image.src}
-              ref={(el) => {
-                if (el) itemRefs.current.set(image.src, el);
-                else itemRefs.current.delete(image.src);
-              }}
               style={{
                 aspectRatio: `${image.width} / ${image.height}`,
-                "--stagger": `${(originalIndex % STAGGER_MAX_INDEX) * STAGGER_STEP}s`,
               } as React.CSSProperties}
             >
-              <SketchbookMediaCard item={image} onOpen={() => onOpen(image)} />
+              <SketchbookMediaCard item={image} eager={index < 3} onOpen={() => onOpen(image)} />
             </div>
           ))}
         </div>
