@@ -1,5 +1,7 @@
 "use client";
 
+import { useLanguage } from "@/components/i18n/language-provider";
+
 import { coverImages } from "@/lib/work-images";
 import sketchbookImage from "@/public/images/gradients/portfolio-sketchbook.jpg";
 import contactImage from "@/public/images/gradients/portfolio-content me.png";
@@ -12,6 +14,7 @@ import { WorkCard } from "@/components/portfolio/work-card";
 import { AwardsBadgeCard } from "@/components/portfolio/awards-badge-card";
 
 export function WorkCards() {
+  const { locale } = useLanguage();
   return (
     <div id="work" className="works" aria-label="Selected work">
       <WorkCard
@@ -32,7 +35,7 @@ export function WorkCards() {
         imageAlt="Selected brand design projects"
         objectPosition="center 65%"
         title="Portfolio"
-        subtitle="Building brands from positioning to system."
+        subtitle={locale === "zh" ? "从品牌定位到视觉系统，打造完整品牌。" : "Building brands from positioning to system."}
       />
 
       <WorkCard
@@ -41,7 +44,7 @@ export function WorkCards() {
         image={aboutImage}
         imageAlt="Portrait of Mandy ZhangMan"
         title="About Me"
-        subtitle="Brand designer, AI tinkerer, and problem-solver."
+        subtitle={locale === "zh" ? "品牌设计师、AI 探索者，也擅长解决问题。" : "Brand designer, AI tinkerer, and problem-solver."}
       />
 
       <WorkCard

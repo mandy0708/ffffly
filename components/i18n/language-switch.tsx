@@ -12,9 +12,8 @@ export function LanguageSwitch() {
     document.cookie = `${LOCALE_COOKIE}=${next}; Path=/; Max-Age=31536000; SameSite=Lax${location.protocol === 'https:' ? '; Secure' : ''}`;
     startTransition(() => router.refresh());
   }
-  return <div className="language-switch" role="group" aria-label="Language / 语言" aria-busy={pending}>
-    <button type="button" lang="zh-CN" aria-label="中文（中英混合）" aria-pressed={locale === 'zh'} disabled={pending} onClick={() => change('zh')}>中</button>
-    <span aria-hidden="true">/</span>
-    <button type="button" lang="en" aria-label="English" aria-pressed={locale === 'en'} disabled={pending} onClick={() => change('en')}>EN</button>
-  </div>;
+  const label = locale === 'zh' ? 'Switch to English' : '切换为中文（中英混合）';
+  return <button className="language-switch" type="button" aria-label={label} title={label} aria-busy={pending} disabled={pending} onClick={() => change(locale === 'zh' ? 'en' : 'zh')}>
+    <span lang={locale === 'zh' ? 'zh-CN' : 'en'}>{locale === 'zh' ? '中' : 'EN'}</span>
+  </button>;
 }
