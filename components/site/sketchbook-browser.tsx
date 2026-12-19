@@ -1,4 +1,5 @@
 "use client";
+import { useLanguage } from "@/components/i18n/language-provider";
 
 import { useState } from 'react';
 import { useSearchParams } from 'next/navigation';
@@ -20,6 +21,7 @@ const SUBTITLES = {
 };
 
 export function SketchbookBrowser({ items }: { items: SketchbookMedia[] }) {
+  const { t } = useLanguage();
   const params = useSearchParams();
   const form = params.get('tag') === 'motion' ? 'motion' : 'graphic';
   const ai = params.get('ai') === '1' ? 'ai' : 'all';
@@ -34,13 +36,13 @@ export function SketchbookBrowser({ items }: { items: SketchbookMedia[] }) {
     window.history.pushState(null, '', `${url.pathname}${url.search}${url.hash}`);
   }
   return <>
-    <BrowseHeading title="Visual Sketchbook" subtitle={SUBTITLES[`${form}-${ai}`]} />
+    <BrowseHeading title="Visual Sketchbook" subtitle={t(SUBTITLES[`${form}-${ai}`])} />
     <div className="browse-filters sketchbook-filters">
-      <FilterPills options={FORMS} value={form} onChange={value => select('tag', value)} label="作品形式" />
+      <FilterPills options={FORMS} value={form} onChange={value => select('tag', value)} label={t("作品形式")} />
       <AIFilterSwitch active={ai === 'ai'} onChange={active => select('ai', active ? 'ai' : 'all')} />
     </div>
     <div className="sketchbook-results">
-      {filtered.length === 0 ? <p className="sketchbook-empty" role="status">这个分类的作品正在整理中。</p>
+      {filtered.length === 0 ? <p className="sketchbook-empty" role="status">{t("这个分类的作品正在整理中。")}</p>
         : form === 'graphic' ? <SketchbookMasonry images={graphicItems} onOpen={openVideo} />
         : <div className="sketchbook-motion-grid" style={{ '--motion-row-height': `${MOTION_ROW_HEIGHT}px` } as CSSProperties}>
           {filtered.map(item => <div className="sketchbook-motion-item" key={item.id} style={{ '--media-ratio': item.width / item.height } as CSSProperties}>

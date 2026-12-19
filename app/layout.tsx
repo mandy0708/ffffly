@@ -1,3 +1,5 @@
+import { getLocale } from "@/lib/i18n/server";
+import { LanguageProvider } from "@/components/i18n/language-provider";
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
@@ -16,14 +18,15 @@ export const metadata: Metadata = {
   description: "Mandy ZhangMan's portfolio for brand design, IP and visual identity.",
 };
 
-export default function RootLayout({
+export default async function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const locale = await getLocale();
   return (
-    <html data-theme="dark" lang="zh-CN" className={`${inter.variable} h-full antialiased`}>
-      <body className="min-h-full flex flex-col">{children}</body>
+    <html data-theme="dark" lang={locale === "en" ? "en" : "zh-CN"} className={`${inter.variable} h-full antialiased`}>
+      <body className="min-h-full flex flex-col"><LanguageProvider locale={locale}>{children}</LanguageProvider></body>
     </html>
   );
 }

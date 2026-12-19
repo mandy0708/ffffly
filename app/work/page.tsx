@@ -1,3 +1,5 @@
+import { getLocale } from "@/lib/i18n/server";
+import { localizeProject } from "@/lib/i18n/projects";
 import type { Metadata } from "next";
 import { DotField } from "@/components/portfolio/dot-field";
 import { SiteNav } from "@/components/site/site-nav";
@@ -11,7 +13,7 @@ export const metadata: Metadata = {
   description: "Selected brand design work for Zhipu AI and 4Paradigm.",
 };
 
-const projects: WorkProject[] = [
+function getProjects(locale: Awaited<ReturnType<typeof getLocale>>): WorkProject[] { return [
   ...comingSoonProjects.map((project) => ({
     slug: project.slug,
     tag: project.tag,
@@ -20,7 +22,7 @@ const projects: WorkProject[] = [
     image: coverImages[project.slug as keyof typeof coverImages],
     comingSoon: true,
   })),
-  ...workProjects.map((project) => ({
+  ...workProjects.map((item) => localizeProject(item, locale)).map((project) => ({
     slug: project.slug,
     tag: project.tag,
     categories: project.categories,
@@ -29,11 +31,12 @@ const projects: WorkProject[] = [
     date: project.date,
     image: coverImages[project.slug as keyof typeof coverImages],
   })),
-];
+]; }
 
 export default async function WorkPage({ searchParams }: { searchParams: Promise<{ category?: string }> }) {
   // Resolve query parameters on the server so the first response matches a deep link.
   await searchParams;
+  const projects = getProjects(await getLocale());
   return (
     <main className="site-shell">
       <DotField fixed />

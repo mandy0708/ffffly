@@ -1,4 +1,5 @@
 "use client";
+import { useLanguage } from "@/components/i18n/language-provider";
 
 import Image from "next/image";
 import { FilterPills } from "./filter-pills";
@@ -49,6 +50,7 @@ const BRANDING_ORDER = [
 ];
 
 export function WorkGrid({ projects }: { projects: WorkProject[] }) {
+  const { t } = useLanguage();
   const searchParams = useSearchParams();
   const requested = searchParams.get("category");
   const active = requested && CATEGORIES.some(category => category === requested) ? requested : CATEGORIES[0];
@@ -75,7 +77,7 @@ export function WorkGrid({ projects }: { projects: WorkProject[] }) {
 
   return (
     <>
-      <BrowseHeading title="Projects & creative endeavors" subtitle={SUBTITLES[active]} />
+      <BrowseHeading title="Projects & creative endeavors" subtitle={t(SUBTITLES[active])} />
       <div className="browse-filters">
         <FilterPills options={CATEGORIES.map(category => ({ value: category, label: category }))} value={active} onChange={selectCategory} label="Project category" />
       </div>
@@ -125,7 +127,7 @@ export function WorkGrid({ projects }: { projects: WorkProject[] }) {
 
       {showComingSoon && (
         <div className="coming-soon-toast" role="status">
-          筹备中
+          {t("筹备中")}
         </div>
       )}
     </>

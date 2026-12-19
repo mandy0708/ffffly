@@ -1185,3 +1185,15 @@ button.sketchbook-media-button { cursor: pointer; }
 @media (prefers-reduced-motion: reduce) { .ai-filter-label, .ai-filter-track, .ai-filter-thumb { transition: none; } }
 
 .sketchbook-status { position: absolute; top: 12px; left: 12px; z-index: 1; padding: 5px 10px; border: 1px solid #ffffff26; border-radius: 7px; background: #181a1ded; color: #e4e6e9; font-size: 12px; font-weight: 500; line-height: 1.4; pointer-events: none; }
+
+/* Language preference stays in the fixed capsule, including on phones. */
+.language-switch { display: flex; align-items: center; gap: 1px; flex-shrink: 0; color: #656970; }
+.language-switch button { display: grid; place-items: center; min-width: 30px; min-height: 40px; padding: 0 4px; border: 0; background: transparent; color: #96999e; font: inherit; font-size: 12px; cursor: pointer; transition: color .2s; }
+.language-switch button[aria-pressed="true"] { color: #eee; }
+.language-switch button:hover { color: #fff; }
+.language-switch button:focus-visible { outline: 2px solid #a5bfff; outline-offset: 1px; border-radius: 8px; }
+.language-switch[aria-busy="true"] { cursor: progress; }
+html[lang="en"] .expertise-zh, html[lang="en"] .best-card-title { font-size: 20px; line-height: 1.3; }
+html[lang="en"] .expertise-items { line-height: 1.8; }
+@media (min-width: 641px) { .top-nav, .site-nav { width: 630px; } }
+@media (max-width: 640px) { .language-switch { margin-left: auto; margin-right: 8px; } .language-switch button { min-width: 32px; } }

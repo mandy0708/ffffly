@@ -1,3 +1,5 @@
+import { getLocale } from "@/lib/i18n/server";
+import { translate } from "@/lib/i18n/messages";
 import { CopyContact } from "@/components/site/copy-contact";
 import type { Metadata } from "next";
 import Image from "next/image";
@@ -106,7 +108,9 @@ const toolGroups: { zh: string; en: string; tools: string[][] }[] = [
   },
 ];
 
-export default function AboutPage() {
+export default async function AboutPage() {
+  const locale = await getLocale();
+  const t = (text: string) => translate(text, locale);
   return (
     <main className="site-shell">
       <DotField fixed />
@@ -115,30 +119,30 @@ export default function AboutPage() {
         <div className="about-title-block">
           <h1>Brand &amp; Creative Expert</h1>
           <p className="about-title-sub">
-            从品牌策略、创意与视觉系统，到传播、数字体验、空间与实体，构建完整的品牌体验
+            {t("从品牌策略、创意与视觉系统，到传播、数字体验、空间与实体，构建完整的品牌体验")}
           </p>
         </div>
 
         <div className="section-title-block">
           <h2>Capabilities</h2>
-          <p className="section-subtitle">从品牌策略到全触点落地，覆盖品牌完整链路</p>
+          <p className="section-subtitle">{t("从品牌策略到全触点落地，覆盖品牌完整链路")}</p>
         </div>
         <div className="expertise-grid">
           {capabilities.map((capability) => (
             <div className="expertise-card" key={capability.en}>
               <div className="expertise-icon">{capability.icon}</div>
               <div className="expertise-head">
-                <h3 className="expertise-zh">{capability.zh}</h3>
-                <span className="expertise-en">{capability.en}</span>
+                <h3 className="expertise-zh">{t(capability.zh)}</h3>
+                {locale === "zh" && <span className="expertise-en">{capability.en}</span>}
               </div>
-              <p className="expertise-items">{capability.items.join(" / ")}</p>
+              <p className="expertise-items">{capability.items.map(t).join(" / ")}</p>
             </div>
           ))}
         </div>
 
         <div className="section-title-block">
           <h2>AI-Native Creative Workflow</h2>
-          <p className="section-subtitle">深度使用 AI，并将其融入从创意探索、视觉生成到设计与数字体验</p>
+          <p className="section-subtitle">{t("深度使用 AI，并将其融入从创意探索、视觉生成到设计与数字体验")}</p>
         </div>
         <div className="best-grid">
           {toolGroups.map((group, i) => (
@@ -148,14 +152,14 @@ export default function AboutPage() {
               data-tone={i}
               key={group.zh}
             >
-              <h3 className="best-card-title">{group.zh}</h3>
-              <span className="best-card-en">{group.en}</span>
+              <h3 className="best-card-title">{t(group.zh)}</h3>
+              {locale === "zh" && <span className="best-card-en">{group.en}</span>}
               <div className="best-card-panel">
                 <p className="best-card-tools">
                   {group.tools.map((line, li) => (
                     <span key={li}>
                       {li > 0 && <br />}
-                      {line.join("/")}
+                      {line.map(t).join("/")}
                     </span>
                   ))}
                 </p>
@@ -166,23 +170,23 @@ export default function AboutPage() {
 
         <div className="section-title-block">
           <h2>Awards &amp; Recognition</h2>
-          <p className="section-subtitle">覆盖品牌、视觉识别与创意设计领域的专业认可</p>
+          <p className="section-subtitle">{t("覆盖品牌、视觉识别与创意设计领域的专业认可")}</p>
         </div>
         <div className="awards-list">
           {awards.map((award) => (
             <div className="awards-item" key={award.num}>
               <div className="awards-item-left">
                 <span className="awards-num">{award.num}</span>
-                <h3 className="awards-title">{award.title}</h3>
+                <h3 className="awards-title">{t(award.title)}</h3>
               </div>
-              <span className="awards-detail">{award.detail}</span>
+              <span className="awards-detail">{t(award.detail)}</span>
             </div>
           ))}
         </div>
 
         <div className="section-title-block" id="contact">
           <h2>Contact</h2>
-          <p className="section-subtitle">期待与优秀的团队，共同创造有影响力的品牌</p>
+          <p className="section-subtitle">{t("期待与优秀的团队，共同创造有影响力的品牌")}</p>
         </div>
         <div className="contact-block">
           <div className="contact-item">

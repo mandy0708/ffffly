@@ -1,3 +1,6 @@
+import { getLocale } from "@/lib/i18n/server";
+import { localizeProject } from "@/lib/i18n/projects";
+import { translate } from "@/lib/i18n/messages";
 import type { Metadata } from "next";
 import Image from "next/image";
 import { notFound } from "next/navigation";
@@ -16,7 +19,9 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: PageProps<"/work/[slug]">): Promise<Metadata> {
   const { slug } = await params;
-  const project = getWorkProject(slug);
+  const locale = await getLocale();
+  const source = getWorkProject(slug);
+  const project = source && localizeProject(source, locale);
   if (!project) return {};
   return {
     title: `${project.title} — Mandy ZhangMan`,
@@ -26,7 +31,9 @@ export async function generateMetadata({ params }: PageProps<"/work/[slug]">): P
 
 export default async function WorkProjectPage({ params }: PageProps<"/work/[slug]">) {
   const { slug } = await params;
-  const project = getWorkProject(slug);
+  const locale = await getLocale();
+  const source = getWorkProject(slug);
+  const project = source && localizeProject(source, locale);
   if (!project) notFound();
 
   const cover = coverImages[project.slug as keyof typeof coverImages];
@@ -37,7 +44,7 @@ export default async function WorkProjectPage({ params }: PageProps<"/work/[slug
   const currentIndex = workProjects.findIndex((p) => p.slug === project.slug);
   const relatedCount = workProjects.length - 1;
   const relatedProjects = Array.from({ length: relatedCount }, (_, i) => {
-    const p = workProjects[(currentIndex + 1 + i) % workProjects.length];
+    const p = localizeProject(workProjects[(currentIndex + 1 + i) % workProjects.length], locale);
     return { slug: p.slug, tag: p.tag, year: p.year, title: p.title, image: coverImages[p.slug as keyof typeof coverImages] };
   });
 
@@ -51,22 +58,22 @@ export default async function WorkProjectPage({ params }: PageProps<"/work/[slug
         </div>
 
         <div className="project-hero">
-          <Image src={cover} alt={project.title} fill sizes="(max-width: 1140px) 100vw, 1140px" style={{ objectFit: "cover" }} priority />
+          <Image src={cover} alt={project.title} fill sizes="(max-width: 1140px) 100vw, 1140px" style={{ objectFit: "cover" }} preload />
         </div>
 
         <div className="project-overview">
           <aside className="project-meta-sidebar">
             <div className="project-meta-item">
-              <span className="label">服务品牌</span>
+              <span className="label">{translate("服务品牌", locale)}</span>
               <span className="value">{project.client}</span>
             </div>
             <div className="project-meta-item">
-              <span className="label">角色</span>
+              <span className="label">{translate("角色", locale)}</span>
               <span className="value">{project.role}</span>
             </div>
             <div className="project-meta-item">
-              <span className="label">交付成果</span>
-              <span className="value">{project.deliverables.join("、")}</span>
+              <span className="label">{translate("交付成果", locale)}</span>
+              <span className="value">{project.deliverables.join(locale === "en" ? ", " : "、")}</span>
             </div>
           </aside>
           <div className="project-narrative">
