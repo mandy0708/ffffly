@@ -66,3 +66,13 @@ Finder 红标优先将视频标记为点击播放，蓝标继续决定 With AI�
 ## 2026-12-15 V25 Sketchbook 交互调整
 
 当前运行目录 `/srv/homepage/releases/sketchbook-bd4bf44`，实际上线提交 `bd4bf44`。保留 `ai-switch-f790cd6` 与 `release.conf.v24` 可回滚，复用依赖及图片缓存。55 件素材中 21 件 With AI；校招图取消 AI，两个视频标注「创作中」。构建及类型检查通过，正式主要页面与四种筛选 HTTPS 200，校招图排除与两处视频标签验证通过。
+
+## 2026-12-19 V26 双语作品集
+
+当前运行目录 `/srv/homepage/releases/bilingual-5242ea1`，实际提交 `5242ea1`。保留 `sketchbook-bd4bf44` 与 `release.conf.v25` 可回滚，沿用依赖及图片缓存。
+
+地区判断使用 Nginx 覆盖的 `X-Real-IP`（已核验 `$remote_addr`），服务器 Country 服务连通。手动 cookie 优先，其次 CN/HK/TW 中英混合、其他已识别地区英文，未知时按浏览器语言。服务端首次渲染对应语言，主要页面改为动态渲染。
+
+服务器构建、类型检查、22个英文页面与中文文案验证通过；五地区模拟 IP 与浏览器冲突时默认语言通过；正式浏览器切换中文与刷新记忆通过；原独立名片工具回归正常。手机工具卡内框按内容高度、五条奖项名称统一左对齐。
+
+SSH ED25519 主机指纹与此前会话记录一致：`SHA256:rVusxfyrT9Oas2GVRzKddDIkfV3Ojzuvx5bZfNjjflE`。临时 known_hosts 缺失时须按该指纹核对，不能关闭主机密钥检查。

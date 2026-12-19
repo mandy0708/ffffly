@@ -1,6 +1,6 @@
 # 网站语言模式
 
-本地开发已支持中英混合 `zh` 与全英文 `en`。尚未正式发布，线上版本仍按 VERSIONS.md。
+2026-12-19 已作为 V26 发布，支持中英混合 `zh` 与全英文 `en`，版本见 VERSIONS.md。
 
 ## 首次访问
 
@@ -14,7 +14,7 @@
 
 ## 地区来源与降级
 
-ECS 读取 Nginx 覆盖写入的 `X-Real-IP`，不采用客户端提交的国家头或 `X-Forwarded-For` 链。当前线上 Nginx 配置在发布前需核对 `proxy_set_header X-Real-IP $remote_addr`；Next 端口应继续只监听回环地址。
+ECS 读取 Nginx 覆盖写入的 `X-Real-IP`，不采用客户端提交的国家头或 `X-Forwarded-For` 链。本次发布已核对线上 Nginx 配置包含 `proxy_set_header X-Real-IP $remote_addr`；Next 端口应继续只监听回环地址。
 
 `lib/i18n/server.ts` 使用 Country（https://country.is/）服务查询 IP 对应的国家/地区，IPv4 与 IPv6 均支持。查询在服务器端进行，将访问 IP 发往该服务；不发送 cookie 或页面内容，不请求浏览器定位权限。成功结果缓存 24 小时，失败缓存 1 分钟；内存缓存最多 2000 项。每次查询超时 1.2 秒后直接使用浏览器语言，不阻断页面。IP 地区识别并非精确定位，VPN/代理会影响自动判断，手动选择始终优先。
 
