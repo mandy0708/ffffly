@@ -1,6 +1,14 @@
 [
   {
     "form": "graphic",
+    "file": "20261021 (2).png"
+  },
+  {
+    "form": "graphic",
+    "file": "AFT主视觉-修改稿_画板 1 副本 4.jpg"
+  },
+  {
+    "form": "graphic",
     "file": "20260932.png"
   },
   {
@@ -201,11 +209,13 @@
   },
   {
     "form": "motion",
-    "file": "红包封面.mov"
+    "file": "Red Envelope.mov",
+    "title": "红包封面"
   },
   {
     "form": "motion",
-    "file": "HARBIN.mp4"
+    "file": "Harbin.mp4",
+    "title": "HARBIN"
   },
   {
     "form": "motion",
@@ -217,6 +227,6 @@
   },
   {
     "form": "motion",
-    "file": "Gemini_Generated_Gif_zgxe1czgxe1czgxe (1).gif"
+    "file": "Gif about me.gif"
   }
 ]
